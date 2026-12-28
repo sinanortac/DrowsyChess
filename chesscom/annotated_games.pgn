@@ -1,0 +1,1389 @@
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.22"]
+[Round "-"]
+[White "sMurfinurelo"]
+[Black "DreadfulCurve01"]
+[Result "0-1"]
+[WhiteElo "1105"]
+[BlackElo "1037"]
+[TimeControl "600"]
+[EndTime "10:56:52 GMT+0000"]
+[Termination "DreadfulCurve01 mat ederek kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:10:00] [%eval 0.30] } 1... e5 { [%clk 0:10:00] [%eval 0.32] }
+2. Nf3 { [%clk 0:09:59.2] [%eval 0.28] } 2... Nf6
+{ [%clk 0:09:57.1] [%eval 0.40] } 3. Nc3 { [%clk 0:09:52.9] [%eval 0.07] } 3...
+Nc6 { [%clk 0:09:55.3] [%eval 0.05] } 4. Bb5 { [%clk 0:09:49.4] [%eval 0.02] }
+4... Nd4 { [%clk 0:09:21.4] [%eval 0.02] } 5. Nxe5
+{ [%clk 0:09:10.3] [%eval -0.42] } 5... Nxb5 { [%clk 0:08:33.1] [%eval 0.44] }
+6. Nxb5 { [%clk 0:09:05.3] [%eval 0.55] } 6... d6
+{ [%clk
+0:08:14.4] [%eval 1.03] } 7. Nd3 { [%clk 0:08:55] [%eval 0.78] } 7...
+Nxe4 { [%clk 0:08:09.7] [%eval 1.08] } 8. Qe2 { [%clk
+0:08:51.8] [%eval 0.97] }
+8... Qe7 { [%clk 0:08:08.6] [%eval 1.00] } 9. Nxc7+
+{ [%clk 0:08:30.2] [%eval 0.87] } 9... Qxc7 { [%clk 0:07:45.1] [%eval 0.92] }
+10. Qxe4+ { [%clk 0:08:28.6] [%eval 0.92] } 10... Be7
+{ [%clk 0:07:34.3] [%eval 0.92] } 11. O-O { [%clk 0:08:22.7] [%eval 0.02] }
+11... O-O { [%clk 0:07:30.7] [%eval 1.05] } 12. Re1
+{ [%clk 0:08:19.6] [%eval 0.05] } 12... Bf6 { [%clk 0:07:24.7] [%eval 1.08] }
+13. c3 { [%clk 0:08:07.1] [%eval -0.32] } 13... Be6
+{ [%clk
+0:07:04.9] [%eval 0.59] } 14. Nf4 { [%clk 0:07:55.3] [%eval 0.49] }
+14... Rfe8 { [%clk 0:06:21.4] [%eval 0.53] } 15. Nd5
+{ [%clk 0:07:23.5] [%eval 0.54] } 15... Qc5 { [%clk 0:05:33.3] [%eval 1.73] }
+16. c4 { [%clk 0:06:35.1] [%eval -6.22] } 16... Bd4
+{ [%clk 0:04:59.7] [%eval -0.54] } 17. d3 { [%clk 0:06:08.3] [%eval -7.64] }
+17... Bxf2+ { [%clk 0:04:51.7] [%eval -7.64] } 18. Kf1
+{ [%clk 0:05:54.3] [%eval -7.84] } 18... Bxe1
+{ [%clk 0:04:46.4] [%eval -7.69] } 19. Qxe1 { [%clk
+0:05:44.4] [%eval -8.94] }
+19... Bxd5 { [%clk 0:04:43.7] [%eval -8.76] } 20. Qg3
+{ [%clk 0:05:31] [%eval -9.08] } 20... Bc6 { [%clk 0:04:05.5] [%eval -8.62] }
+21. Bh6 { [%clk 0:05:20.7] [%eval -8.83] } 21... g6
+{ [%clk 0:04:04.8] [%eval -8.75] } 22. Rd1 { [%clk 0:05:07.1] [%eval -10.52] }
+22... Re6 { [%clk 0:03:58.3] [%eval -9.48] } 23. a3
+{ [%clk 0:04:58.4] [%eval -10.43] } 23... Rf6+
+{ [%clk 0:03:48.8] [%eval -10.75] } 24. Ke1 { [%clk 0:04:47.3] [%eval -18.36] }
+24... Re8+ { [%clk
+0:03:46.5] [%eval -11.84] } 25. Kd2
+{ [%clk 0:04:42.7] [%eval -11.95] } 25... Rf2+
+{ [%clk 0:03:10.9] [%eval -10.62] } 26. Kc1 { [%clk 0:04:33.9] [%eval -11.66] }
+26... Qd4 { [%clk 0:03:04.2] [%eval -11.21] } 27. b3
+{ [%clk 0:04:10.6] [%eval #-1] } 27... Qb2# { [%clk 0:03:01.7] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.22"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "sMurfinurelo"]
+[Result "1-0"]
+[WhiteElo "1242"]
+[BlackElo "1096"]
+[TimeControl "600"]
+[EndTime "11:08:14 GMT+0000"]
+[Termination "DreadfulCurve01 rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. d4 { [%clk 0:10:00] [%eval 0.13] } 1... e5 { [%clk 0:10:00] [%eval 1.38] }
+2. dxe5 { [%clk 0:09:57.4] [%eval 1.42] } 2... Bc5
+{ [%clk 0:09:57.6] [%eval 1.85] } 3. Nf3 { [%clk 0:09:49] [%eval 1.57] } 3...
+d6 { [%clk 0:09:53.5] [%eval 2.05] } 4. exd6 { [%clk 0:09:22.7] [%eval 1.45] }
+4... Ne7 { [%clk 0:09:37.8] [%eval 1.94] } 5. Nc3
+{ [%clk 0:09:01.5] [%eval 1.91] } 5... O-O { [%clk 0:09:19.3] [%eval 7.30] } 6.
+dxe7 { [%clk 0:08:59] [%eval 7.19] } 6... Bxf2+
+{ [%clk
+0:09:12.4] [%eval 9.34] } 7. Kxf2 { [%clk 0:08:52.9] [%eval 9.08] }
+7... Qxe7 { [%clk 0:09:01.5] [%eval 9.03] } 8. e4
+{ [%clk
+0:08:40.1] [%eval 8.60] } 8... Qc5+ { [%clk 0:08:55.7] [%eval 9.26] }
+9. Be3 { [%clk 0:08:36.8] [%eval 9.28] } 9... Qe7
+{ [%clk 0:08:50.9] [%eval 9.30] } 10. Bc4 { [%clk 0:08:32.5] [%eval 8.84] }
+10... Nc6 { [%clk 0:08:47.8] [%eval 8.89] } 11. Rf1
+{ [%clk 0:08:30.3] [%eval 8.91] } 11... Bg4 { [%clk 0:08:45.9] [%eval 8.86] }
+12. Kg1 { [%clk 0:08:27.7] [%eval 9.04] } 12... Rad8
+{ [%clk 0:08:39.7] [%eval 9.13] } 13. Nd5 { [%clk 0:08:15.9] [%eval 8.27] }
+13... Qe8 { [%clk
+0:08:21.5] [%eval 9.12] } 14. Qd3
+{ [%clk 0:07:40.4] [%eval 8.78] } 14... Ne5 { [%clk 0:08:07.4] [%eval 10.11] }
+15. Nxe5 { [%clk 0:07:37.6] [%eval 10.04] } 15... Qxe5
+{ [%clk 0:08:07.3] [%eval 10.01] } 16. Bf4 { [%clk 0:07:27.1] [%eval 10.02] }
+16... Qxb2 { [%clk 0:07:58.6] [%eval 10.61] } 17. Bxc7
+{ [%clk 0:07:17.6] [%eval 9.98] } 17... Rc8 { [%clk
+0:07:33] [%eval 10.95] }
+18. Ne7+ { [%clk 0:07:14.2] [%eval 12.07] } 18... Kh8
+{ [%clk 0:07:29.2] [%eval 12.49] } 19. Nxc8 { [%clk 0:07:12.9] [%eval 12.45] }
+19... Rxc8 { [%clk 0:07:29.1] [%eval 12.73] } 20. Rxf7
+{ [%clk 0:07:00.6] [%eval 9.19] } 20... Qxa1+
+{ [%clk 0:07:13.5] [%eval 10.57] } 21. Qf1 { [%clk 0:06:58.1] [%eval 7.53] }
+21... Qd4+ { [%clk
+0:07:06.2] [%eval 8.55] } 22. Kh1
+{ [%clk 0:06:41.7] [%eval 8.72] } 22... h6 { [%clk 0:06:51.5] [%eval #11] } 23.
+h3 { [%clk
+0:06:30.8] [%eval 9.45] } 23... Bd1 { [%clk 0:06:08.2] [%eval #5] }
+24. Bb3 { [%clk 0:06:17.3] [%eval 10.74] } 24... Qxe4
+{ [%clk 0:05:55.8] [%eval #8] } 25. Qxd1 { [%clk 0:06:03.7] [%eval 10.74] }
+25... b5 { [%clk 0:05:32.9] [%eval 14.52] } 26. Qd7
+{ [%clk 0:05:32.3] [%eval 14.68] } 26... Qe1+ { [%clk 0:05:17.3] [%eval #9] }
+27. Kh2 { [%clk 0:05:30.9] [%eval #7] } 27... Qe8
+{ [%clk 0:05:00.6] [%eval #6] } 28. Rxg7 { [%clk 0:05:09.6] [%eval 12.13] }
+28... Qxd7 { [%clk
+0:04:38.6] [%eval 18.34] } 29. Rxd7
+{ [%clk 0:05:01.3] [%eval 13.31] } 29... Rg8 { [%clk 0:04:35.5] [%eval #3] }
+30. Be5+ { [%clk 0:04:59.4] [%eval #2] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.22"]
+[Round "-"]
+[White "sMurfinurelo"]
+[Black "DreadfulCurve01"]
+[Result "0-1"]
+[WhiteElo "1090"]
+[BlackElo "1317"]
+[TimeControl "600"]
+[EndTime "11:20:47 GMT+0000"]
+[Termination "DreadfulCurve01 kazandı - rakip oyunu yarıda bıraktı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:10:00] [%eval 0.34] } 1... e5 { [%clk 0:10:00] [%eval 0.37] }
+2. f4 { [%clk 0:09:58] [%eval -0.45] } 2... exf4
+{ [%clk 0:09:54.8] [%eval -0.44] } 3. d4 { [%clk 0:09:56.8] [%eval -1.12] }
+3... Qh4+ { [%clk 0:09:42.7] [%eval -0.90] } 4. Ke2
+{ [%clk 0:09:14.7] [%eval -0.91] } 4... Nf6 { [%clk 0:09:36.1] [%eval -0.17] }
+5. Nf3 { [%clk 0:09:09] [%eval -0.20] } 5... Qh5
+{ [%clk 0:09:17] [%eval 0.64] } 6. Nc3 { [%clk 0:09:00] [%eval 0.59] } 6... Nc6
+{ [%clk 0:09:10.3] [%eval 0.59] } 7. Bxf4 { [%clk 0:08:56.2] [%eval -0.61] }
+7... Bb4 { [%clk 0:09:00.8] [%eval -0.60] } 8. Bxc7
+{ [%clk 0:08:51.9] [%eval -2.67] } 8... Bxc3 { [%clk 0:08:56.1] [%eval -2.82] }
+9. bxc3 { [%clk 0:08:47.7] [%eval -3.03] } 9... Nxe4
+{ [%clk 0:08:54.1] [%eval -3.27] } 10. Ke3 { [%clk 0:08:31.2] [%eval -4.77] }
+10... Nxc3 { [%clk 0:08:47.1] [%eval 0.57] } 11. Qd3
+{ [%clk
+0:08:26.7] [%eval -5.92] } 11... Qh6+ { [%clk 0:08:34.5] [%eval 4.84] }
+12. Bf4 { [%clk 0:08:17.5] [%eval -5.74] } 12... Nd5+
+{ [%clk 0:08:27.7] [%eval -5.78] } 13. Kf2 { [%clk 0:08:10.7] [%eval -5.96] }
+13... Qxf4 { [%clk 0:08:24.9] [%eval -5.49] } 14. g3
+{ [%clk 0:08:06] [%eval -5.89] } 14... Qf6 { [%clk 0:08:18.2] [%eval -5.89] }
+15. Re1+ { [%clk 0:08:02.8] [%eval -6.15] } 15... Nce7
+{ [%clk 0:08:13.6] [%eval -6.07] } 16. Qb5 { [%clk 0:07:58.3] [%eval -6.83] }
+16... O-O { [%clk
+0:08:08.4] [%eval -6.58] } 17. Bh3
+{ [%clk 0:07:51.5] [%eval -7.51] } 17... d6 { [%clk 0:07:53.7] [%eval -7.89] }
+18. Bxc8 { [%clk 0:07:41.9] [%eval -8.01] } 18... Raxc8
+{ [%clk 0:07:49.1] [%eval -8.02] } 19. Qxb7 { [%clk 0:07:25.2] [%eval -10.59] }
+19... Nc6 { [%clk 0:07:41.6] [%eval -7.48] } 20. Kg2
+{ [%clk 0:07:09.2] [%eval -9.42] } 20... Nb6 { [%clk
+0:07:25.9] [%eval -7.29] }
+21. Rhf1 { [%clk 0:06:57.9] [%eval -7.51] } 21... Qg6
+{ [%clk 0:07:10.8] [%eval -6.80] } 22. Nh4 { [%clk 0:06:06.6] [%eval -7.39] }
+22... Qxc2+ { [%clk 0:07:08.1] [%eval -7.54] } 23. Rf2
+{ [%clk 0:06:02.4] [%eval -7.52] } 23... Qc4 { [%clk 0:06:48.5] [%eval -7.92] }
+24. Nf3 { [%clk 0:05:39.1] [%eval -8.49] } 24... Nd5
+{ [%clk
+0:06:16.3] [%eval -7.55] } 25. Qb2 { [%clk 0:05:11.7] [%eval -8.56] }
+25... Nf6 { [%clk 0:06:08.1] [%eval -7.61] } 26. Rc1
+{ [%clk 0:05:05.8] [%eval -7.67] } 26... Qd5 { [%clk 0:05:55.9] [%eval -7.62] }
+27. Rfc2 { [%clk 0:04:55.8] [%eval -8.10] } 27... Ne4
+{ [%clk 0:05:24.1] [%eval -7.20] } 28. Nd2 { [%clk 0:03:49.1] [%eval -21.57] }
+28... Nxd2+ { [%clk
+0:05:17.6] [%eval -10.60] } 29. Kg1
+{ [%clk 0:03:44.9] [%eval -11.42] } 29... Nf3+
+{ [%clk 0:05:05.9] [%eval -11.28] } 30. Kf1 { [%clk 0:03:42.6] [%eval -14.25] }
+30... Nfxd4 { [%clk 0:05:00.2] [%eval -11.46] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.26"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "DenisBaranovAle"]
+[Result "0-1"]
+[WhiteElo "1102"]
+[BlackElo "1254"]
+[TimeControl "300"]
+[EndTime "12:09:42 GMT+0000"]
+[Termination "DenisBaranovAle mat ederek kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:58] [%eval 0.28] } 1... d5 { [%clk 0:04:57.8] [%eval 0.66] }
+2. exd5 { [%clk 0:04:55.7] [%eval 0.62] } 2... Qxd5
+{ [%clk 0:04:57.1] [%eval 0.67] } 3. Nc3 { [%clk 0:04:54.7] [%eval 0.64] } 3...
+Qa5 { [%clk
+0:04:56.2] [%eval 0.65] } 4. Nf3 { [%clk 0:04:41.5] [%eval 0.56] }
+4... Bg4 { [%clk 0:04:54.7] [%eval 1.02] } 5. Bb5+
+{ [%clk
+0:04:33.2] [%eval 0.12] } 5... c6 { [%clk 0:04:49.8] [%eval 0.16] } 6.
+Ba4 { [%clk 0:04:29.7] [%eval -0.10] } 6... Nf6
+{ [%clk
+0:04:40.3] [%eval -0.16] } 7. O-O { [%clk 0:04:27.3] [%eval -0.27] }
+7... h5 { [%clk 0:04:32.7] [%eval 0.26] } 8. h3
+{ [%clk
+0:04:24.2] [%eval 0.28] } 8... e6 { [%clk 0:04:26.2] [%eval 0.18] } 9.
+hxg4 { [%clk 0:04:17.4] [%eval -3.29] } 9... hxg4
+{ [%clk 0:04:12] [%eval -3.91] } 10. Nh2 { [%clk 0:04:16] [%eval -6.95] } 10...
+Qh5 { [%clk 0:04:10.6] [%eval -6.94] } 11. f3
+{ [%clk 0:03:28.8] [%eval -9.47] } 11... g3 { [%clk 0:03:59.1] [%eval -9.41] }
+12. Re1 { [%clk 0:03:00.1] [%eval -9.11] } 12... Qxh2+
+{ [%clk 0:03:54.1] [%eval -9.07] } 13. Kf1 { [%clk 0:02:58.5] [%eval -9.43] }
+13... Qh1+ { [%clk
+0:03:40.9] [%eval -9.16] } 14. Ke2
+{ [%clk 0:02:52.3] [%eval -9.30] } 14... Qxg2+
+{ [%clk 0:03:39.9] [%eval -9.36] } 15. Ke3 { [%clk 0:02:43.5] [%eval -11.41] }
+15... Qf2+ { [%clk 0:03:22.6] [%eval -11.20] } 16. Kd3
+{ [%clk 0:02:33.6] [%eval -11.48] } 16... Rh5
+{ [%clk 0:02:42.9] [%eval -9.50] } 17. Re2 { [%clk 0:02:31.9] [%eval -10.96] }
+17... Rd5+ { [%clk
+0:02:35] [%eval -11.21] } 18. Nxd5
+{ [%clk 0:02:29.8] [%eval -11.17] } 18... Qxf3+
+{ [%clk 0:02:24] [%eval -11.92] } 19. Kc4 { [%clk 0:02:25.1] [%eval #-5] }
+19... b5+ { [%clk 0:02:20.2] [%eval #-4] } 20. Bxb5
+{ [%clk 0:02:21.5] [%eval #-4] } 20... cxb5+ { [%clk 0:02:18] [%eval #-3] } 21.
+Kxb5 { [%clk 0:02:19] [%eval #-3] } 21... Qxd5+
+{ [%clk
+0:02:16.4] [%eval #-2] } 22. Ka4 { [%clk 0:02:16] [%eval #-2] } 22...
+Nc6 { [%clk 0:02:01.6] [%eval #-9] } 23. d3 { [%clk
+0:01:50.6] [%eval #-2] }
+23... Qa5+ { [%clk 0:01:35.8] [%eval #-1] } 24. Kb3
+{ [%clk 0:01:47.3] [%eval #-1] } 24... Rb8+ { [%clk 0:01:34.9] [%eval #-1] }
+25. Kc4 { [%clk 0:01:45] [%eval #-1] } 25... Qb4# { [%clk 0:01:31.4] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.26"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "Jejeisok"]
+[Result "1-0"]
+[WhiteElo "1191"]
+[BlackElo "1001"]
+[TimeControl "300"]
+[EndTime "13:57:29 GMT+0000"]
+[Termination "DreadfulCurve01 mat ederek kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:59.9] [%eval 0.20] } 1... d5
+{ [%clk 0:04:55.1] [%eval 0.56] } 2. exd5 { [%clk 0:04:58.9] [%eval 0.53] }
+2... Qxd5 { [%clk 0:04:54.9] [%eval 0.56] } 3. Nc3
+{ [%clk 0:04:58.2] [%eval 0.56] } 3... Qe6+ { [%clk
+0:04:54.2] [%eval 0.95] }
+4. Nge2 { [%clk 0:04:48] [%eval 0.51] } 4... a6
+{ [%clk 0:04:48.7] [%eval 0.94] } 5. g3 { [%clk
+0:04:45.8] [%eval 0.37] } 5...
+h6 { [%clk 0:04:46.4] [%eval 1.36] } 6. Bg2 { [%clk 0:04:45] [%eval 1.53] }
+6... Qd7 { [%clk
+0:04:45.2] [%eval 1.47] } 7. O-O
+{ [%clk 0:04:42.2] [%eval 1.20] } 7... e6 { [%clk 0:04:43.9] [%eval 1.21] } 8.
+d4 { [%clk
+0:04:37.7] [%eval 1.23] } 8... Bb4 { [%clk 0:04:41.7] [%eval 2.24] }
+9. Ne4 { [%clk 0:04:15] [%eval 2.44] } 9... Nc6
+{ [%clk
+0:04:33.3] [%eval 2.93] } 10. Bf4 { [%clk 0:03:52.9] [%eval 2.19] }
+10... Be7 { [%clk 0:04:28] [%eval 2.13] } 11. Nc5
+{ [%clk
+0:03:46.7] [%eval 1.68] } 11... Bxc5 { [%clk 0:04:25.3] [%eval 1.87] }
+12. dxc5 { [%clk 0:03:45.7] [%eval 1.63] } 12... Qxd1
+{ [%clk 0:04:24.4] [%eval 3.95] } 13. Rfxd1 { [%clk 0:03:43.5] [%eval 3.76] }
+13... Nf6 { [%clk 0:04:23.3] [%eval 4.45] } 14. Nc3
+{ [%clk 0:03:27.5] [%eval 3.43] } 14... O-O { [%clk 0:04:20.9] [%eval 4.74] }
+15. Ne4 { [%clk 0:03:22.5] [%eval 0.17] } 15... Nxe4
+{ [%clk 0:04:19.3] [%eval 0.15] } 16. Bxe4 { [%clk 0:03:21.4] [%eval 0.07] }
+16... Rd8 { [%clk
+0:04:17.2] [%eval 4.54] } 17. Rxd8+
+{ [%clk 0:03:13.8] [%eval 4.51] } 17... Nxd8 { [%clk 0:04:17.1] [%eval 4.48] }
+18. Rd1 { [%clk 0:03:13] [%eval 4.47] } 18... Nc6
+{ [%clk 0:04:14.6] [%eval 4.60] } 19. Bxc7 { [%clk 0:03:07.4] [%eval 4.54] }
+19... Nb4 { [%clk 0:04:02.2] [%eval #1] } 20. Rd8# { [%clk 0:02:54.2] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.27"]
+[Round "-"]
+[White "encolhedinho"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1179"]
+[BlackElo "1096"]
+[TimeControl "300"]
+[EndTime "11:58:08 GMT+0000"]
+[Termination "encolhedinho rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:58.2] [%eval 0.27] } 1... e5
+{ [%clk 0:04:58.9] [%eval 0.19] } 2. f4 { [%clk 0:04:56.6] [%eval -0.62] } 2...
+exf4 { [%clk 0:04:52.8] [%eval -0.50] } 3. Nf3
+{ [%clk 0:04:55.5] [%eval -0.52] } 3... g5 { [%clk 0:04:50] [%eval -0.62] } 4.
+Bc4 { [%clk 0:04:53.1] [%eval -1.20] } 4... Nc6
+{ [%clk 0:04:45.6] [%eval -0.84] } 5. O-O { [%clk 0:04:50.7] [%eval -1.57] }
+5... d6 { [%clk 0:04:39.9] [%eval -1.67] } 6. Bxf7+
+{ [%clk 0:04:43.5] [%eval -5.77] } 6... Kxf7 { [%clk
+0:04:37.5] [%eval -5.66] }
+7. d4 { [%clk 0:04:38.5] [%eval -5.53] } 7... Bg4
+{ [%clk 0:04:34.5] [%eval -4.78] } 8. c3 { [%clk
+0:04:30.7] [%eval -5.23] }
+8... Nf6 { [%clk 0:04:22.9] [%eval -3.74] } 9. Qb3+
+{ [%clk 0:04:28] [%eval -4.11] } 9... Kg7 { [%clk
+0:04:07.4] [%eval -4.02] }
+10. Qxb7 { [%clk 0:04:25.8] [%eval -6.00] } 10... Nxe4
+{ [%clk 0:04:06.4] [%eval -0.72] } 11. Qxc6 { [%clk 0:04:20.7] [%eval -0.74] }
+11... Nf6 { [%clk 0:03:59.1] [%eval 0.78] } 12. Nxg5
+{ [%clk 0:04:14.6] [%eval 1.00] } 12... h6 { [%clk 0:03:42.7] [%eval 0.83] }
+13. Ne4 { [%clk 0:04:02.2] [%eval -3.65] } 13... Nh5
+{ [%clk
+0:02:59] [%eval 2.94] } 14. Bxf4 { [%clk 0:03:54.7] [%eval 3.13] }
+14... Be7 { [%clk 0:02:52.6] [%eval 2.96] } 15. Nbd2
+{ [%clk 0:03:28.4] [%eval 3.20] } 15... Rf8 { [%clk 0:02:44.3] [%eval 3.29] }
+16. Rf2 { [%clk 0:02:54.6] [%eval -3.48] } 16... Nxf4
+{ [%clk 0:02:34] [%eval -4.07] } 17. Raf1 { [%clk 0:02:33.8] [%eval -4.05] }
+17... Ne2+ { [%clk 0:02:20.7] [%eval -0.99] } 18. Kh1
+{ [%clk 0:02:29.6] [%eval -1.06] } 18... Rxf2
+{ [%clk 0:01:39.8] [%eval -0.96] } 19. Rxf2 { [%clk
+0:02:27.5] [%eval -3.30] }
+19... Bh4 { [%clk 0:01:33.7] [%eval -0.28] } 20. Rf1
+{ [%clk 0:02:15.2] [%eval -3.54] } 20... Qe7 { [%clk 0:01:10.6] [%eval 6.81] }
+21. Qxa8 { [%clk 0:02:11.6] [%eval 6.89] } 21... d5
+{ [%clk 0:01:00.8] [%eval 7.90] } 22. Qxd5 { [%clk 0:02:07.4] [%eval 7.99] }
+1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.27"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "wantotrees"]
+[Result "1-0"]
+[WhiteElo "1163"]
+[BlackElo "1064"]
+[TimeControl "300"]
+[EndTime "12:08:05 GMT+0000"]
+[Termination "DreadfulCurve01 zamandan kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.22] } 1... c6 { [%clk 0:04:59.9] [%eval 0.17] }
+2. Nf3 { [%clk 0:04:58.9] [%eval 0.14] } 2... d5
+{ [%clk 0:04:58.9] [%eval 0.07] } 3. exd5 { [%clk 0:04:57.3] [%eval 0.15] }
+3... cxd5 { [%clk 0:04:58] [%eval 0.20] } 4. Bb5+
+{ [%clk 0:04:56.4] [%eval -0.10] } 4... Nc6 { [%clk 0:04:57] [%eval 0.00] } 5.
+Nc3 { [%clk 0:04:54.4] [%eval -0.27] } 5... Bg4
+{ [%clk 0:04:55.4] [%eval -0.19] } 6. O-O { [%clk 0:04:53] [%eval -0.61] } 6...
+Bxf3 { [%clk 0:04:54.5] [%eval -0.10] } 7. Qxf3
+{ [%clk 0:04:52.1] [%eval -0.12] } 7... e6 { [%clk 0:04:54.1] [%eval -0.09] }
+8. d3 { [%clk 0:04:47.9] [%eval -0.39] } 8... g6
+{ [%clk 0:04:53.4] [%eval 0.29] } 9. Qg3 { [%clk 0:04:26.9] [%eval -0.45] }
+9... Bg7 { [%clk 0:04:44.9] [%eval -0.43] } 10. Bg5
+{ [%clk 0:04:23.2] [%eval -0.40] } 10... Ne7 { [%clk 0:04:35.9] [%eval -0.47] }
+11. Rfe1 { [%clk 0:04:12.1] [%eval -0.61] } 11... a6
+{ [%clk 0:04:28.4] [%eval -0.31] } 12. Ba4 { [%clk 0:04:10.5] [%eval -1.35] }
+12... b5 { [%clk
+0:04:23.7] [%eval -1.30] } 13. Bb3
+{ [%clk 0:04:09.1] [%eval -1.30] } 13... Nd4 { [%clk 0:04:17.9] [%eval 0.99] }
+14. Qf4 { [%clk 0:03:51] [%eval -0.85] } 14... O-O
+{ [%clk 0:04:11.1] [%eval -0.47] } 15. Bf6 { [%clk 0:03:44.3] [%eval -1.19] }
+15... Nef5 { [%clk 0:03:56.6] [%eval 5.89] } 16. Bxd8
+{ [%clk 0:03:26.5] [%eval 5.82] } 16... Raxd8 { [%clk
+0:03:53.4] [%eval 6.22] }
+17. a4 { [%clk 0:03:19.7] [%eval 6.03] } 17... b4
+{ [%clk 0:03:47.8] [%eval 6.24] } 18. Ne2 { [%clk
+0:03:15.9] [%eval 6.20] }
+18... Nxe2+ { [%clk 0:03:39.7] [%eval 6.32] } 19. Rxe2
+{ [%clk 0:03:15.8] [%eval 6.25] } 19... Bxb2 { [%clk 0:03:29.8] [%eval 6.17] }
+20. Rb1 { [%clk 0:03:10.2] [%eval 6.14] } 20... Bc3
+{ [%clk 0:03:20.3] [%eval 6.32] } 21. g4 { [%clk 0:03:06.4] [%eval 6.29] }
+21... Nd4 { [%clk 0:03:09.8] [%eval 6.35] } 22. Re3
+{ [%clk
+0:02:57.8] [%eval 6.34] } 22... f6 { [%clk 0:02:55.6] [%eval 6.80] }
+23. h4 { [%clk 0:02:55.9] [%eval 5.87] } 23... Kg7
+{ [%clk 0:02:41.1] [%eval 6.68] } 24. h5 { [%clk 0:02:46.6] [%eval 5.51] }
+24... g5 { [%clk 0:02:38.7] [%eval 6.78] } 25. Qc7+
+{ [%clk 0:02:43] [%eval 6.74] } 25... Kh6 { [%clk 0:02:30.3] [%eval 6.93] } 26.
+Qe7 { [%clk 0:02:29] [%eval 6.68] } 26... a5 { [%clk 0:02:20.5] [%eval 7.96] }
+27. Qc5 { [%clk 0:02:25.1] [%eval 6.64] } 27... Ra8
+{ [%clk
+0:02:00.6] [%eval 7.27] } 28. Rf1 { [%clk 0:02:19.9] [%eval 6.99] }
+28... Rfe8 { [%clk 0:01:39.4] [%eval 7.46] } 29. f4
+{ [%clk 0:02:16.2] [%eval 6.97] } 29... Rg8 { [%clk 0:01:25.1] [%eval 8.55] }
+30. fxg5+ { [%clk 0:02:08.5] [%eval 9.04] } 30... Kxg5
+{ [%clk 0:01:12.1] [%eval 11.63] } 31. Qe7 { [%clk 0:01:51.9] [%eval 8.56] }
+31... Rgf8 { [%clk
+0:01:01.1] [%eval #4] } 32. Qxh7
+{ [%clk 0:01:44.7] [%eval 9.64] } 32... Bd2 { [%clk 0:00:42.9] [%eval #4] } 33.
+Qg6+ { [%clk 0:01:38.1] [%eval #3] } 33... Kh4 { [%clk 0:00:40] [%eval #3] }
+34. Ree1 { [%clk 0:01:01.6] [%eval 7.22] } 34... Bxe1
+{ [%clk 0:00:37.4] [%eval #3] } 35. Rxe1 { [%clk 0:01:01.5] [%eval 9.29] }
+35... Nf3+ { [%clk
+0:00:35.4] [%eval 9.78] } 36. Kf1
+{ [%clk 0:00:59.4] [%eval 7.12] } 36... Nxe1 { [%clk 0:00:34.4] [%eval 7.38] }
+37. Kxe1 { [%clk 0:00:59.3] [%eval 8.38] } 37... Rg8
+{ [%clk 0:00:30.6] [%eval 8.40] } 38. Qf7 { [%clk 0:00:56.6] [%eval 7.03] }
+38... Rxg4 { [%clk 0:00:19.6] [%eval 8.45] } 39. Qxf6+
+{ [%clk 0:00:55.7] [%eval 8.27] } 39... Kh3 { [%clk
+0:00:18.8] [%eval 9.52] }
+40. Qxe6 { [%clk 0:00:53.2] [%eval 10.00] } 40... Rf8
+{ [%clk 0:00:14.5] [%eval 12.84] } 41. Bxd5 { [%clk 0:00:50.6] [%eval 11.14] }
+41... Rf1+ { [%clk 0:00:12.1] [%eval 15.59] } 42. Kxf1
+{ [%clk 0:00:48.7] [%eval 20.67] } 42... b3 { [%clk 0:00:06.3] [%eval #3] } 43.
+cxb3 { [%clk 0:00:47.2] [%eval #10] } 43... Kg3 { [%clk
+0:00:03.1] [%eval #8] }
+44. h6 { [%clk 0:00:45.2] [%eval #8] } 44... Kh4
+{ [%clk 0:00:01.9] [%eval #6] } 45. h7 { [%clk
+0:00:44.1] [%eval #6] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.27"]
+[Round "-"]
+[White "Beatz777"]
+[Black "DreadfulCurve01"]
+[Result "0-1"]
+[WhiteElo "1116"]
+[BlackElo "1216"]
+[TimeControl "300"]
+[EndTime "17:27:27 GMT+0000"]
+[Termination "DreadfulCurve01 rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.29] } 1... e5 { [%clk 0:04:59.9] [%eval 0.32] }
+2. Qh5 { [%clk 0:04:59.1] [%eval -0.25] } 2... Nc6
+{ [%clk 0:04:56.8] [%eval -0.18] } 3. Bc4 { [%clk 0:04:57.9] [%eval -0.15] }
+3... g6 { [%clk 0:04:54.7] [%eval -0.11] } 4. Qf3
+{ [%clk 0:04:56.8] [%eval -0.24] } 4... Nf6 { [%clk 0:04:52.6] [%eval -0.22] }
+5. c3 { [%clk 0:04:56.2] [%eval -0.76] } 5... Bg7
+{ [%clk 0:04:51.3] [%eval -0.72] } 6. d3 { [%clk 0:04:55.2] [%eval -0.77] }
+6... O-O { [%clk 0:04:49.7] [%eval -0.58] } 7. Bg5
+{ [%clk 0:04:54.4] [%eval -0.67] } 7... d6 { [%clk 0:04:42.5] [%eval -0.43] }
+8. h4 { [%clk 0:04:53.2] [%eval -0.47] } 8... Bg4
+{ [%clk 0:04:35.6] [%eval 0.09] } 9. Qg3 { [%clk 0:04:52] [%eval -0.04] } 9...
+Nh5 { [%clk 0:04:24.7] [%eval 6.80] } 10. Bxd8
+{ [%clk 0:04:50.3] [%eval -1.23] } 10... Nxg3
+{ [%clk 0:04:23.8] [%eval -1.16] } 11. Rh2 { [%clk 0:04:44.5] [%eval -2.76] }
+11... Raxd8 { [%clk 0:04:20.9] [%eval -2.74] } 12. fxg3
+{ [%clk 0:04:32.7] [%eval -2.94] } 12... Bh6 { [%clk
+0:04:10.6] [%eval -2.14] }
+13. Nd2 { [%clk 0:04:25.8] [%eval -2.59] } 13... Na5
+{ [%clk 0:04:03.9] [%eval -2.38] } 14. Ngf3 { [%clk 0:04:23.7] [%eval -2.31] }
+14... Nxc4 { [%clk 0:03:58.9] [%eval -2.58] } 15. Nxc4
+{ [%clk 0:04:23.6] [%eval -2.52] } 15... b5 { [%clk 0:03:54.9] [%eval -2.30] }
+16. Na5 { [%clk 0:04:19.8] [%eval -2.07] } 16... c5
+{ [%clk
+0:03:46.4] [%eval -1.86] } 17. Nc6 { [%clk 0:04:17.6] [%eval -2.72] }
+17... Rd7 { [%clk 0:03:44.6] [%eval -2.65] } 18. a4
+{ [%clk 0:03:35.5] [%eval -2.75] } 18... a6 { [%clk 0:03:37.4] [%eval -1.47] }
+19. axb5 { [%clk 0:03:33.9] [%eval -1.45] } 19... axb5
+{ [%clk 0:03:36.2] [%eval -1.39] } 20. Ra7 { [%clk 0:03:33.1] [%eval -6.17] }
+20... Rxa7 { [%clk 0:03:30.6] [%eval -6.46] } 21. Nxa7
+{ [%clk 0:03:33] [%eval -6.57] } 21... Rb8 { [%clk 0:03:19.7] [%eval -5.15] }
+22. Nc6 { [%clk
+0:03:27.5] [%eval -5.82] } 22... Rb7
+{ [%clk 0:03:17.1] [%eval -3.86] } 23. Rh1 { [%clk 0:03:23.1] [%eval -4.56] }
+23... Rc7 { [%clk 0:03:14.4] [%eval -4.87] } 24. Na5
+{ [%clk 0:03:13.3] [%eval -4.91] } 24... Ra7 { [%clk 0:03:13] [%eval -5.09] }
+25. Nb3 { [%clk 0:03:07] [%eval -7.28] } 25... c4
+{ [%clk 0:03:09] [%eval -7.30] } 26. Nbd2 { [%clk 0:03:05.6] [%eval -8.39] }
+26... Ra1+ { [%clk 0:03:04.8] [%eval -8.29] } 27. Kf2
+{ [%clk 0:03:03.2] [%eval -8.45] } 27... Rxh1
+{ [%clk 0:03:03.5] [%eval -8.29] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.28"]
+[Round "-"]
+[White "biss12345"]
+[Black "DreadfulCurve01"]
+[Result "0-1"]
+[WhiteElo "1227"]
+[BlackElo "1270"]
+[TimeControl "300"]
+[EndTime "11:27:45 GMT+0000"]
+[Termination "DreadfulCurve01 rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.27] } 1... e5 { [%clk 0:05:00] [%eval 0.31] }
+2. Nf3 { [%clk 0:04:58.6] [%eval 0.30] } 2... Nf6
+{ [%clk 0:04:54.4] [%eval 0.41] } 3. Bc4 { [%clk 0:04:56.6] [%eval -0.51] }
+3... Nc6 { [%clk 0:04:52.9] [%eval 0.10] } 4. d3
+{ [%clk 0:04:55.4] [%eval 0.10] } 4... d5 { [%clk 0:04:48.3] [%eval 0.48] } 5.
+exd5 { [%clk 0:04:53.6] [%eval 0.49] } 5... Nxd5
+{ [%clk 0:04:47] [%eval 0.41] } 6. O-O { [%clk 0:04:46.7] [%eval 0.40] } 6...
+Nf4 { [%clk 0:04:29.4] [%eval 1.90] } 7. Bxf4 { [%clk 0:04:40.4] [%eval 1.15] }
+7... exf4 { [%clk 0:04:27.8] [%eval 1.21] } 8. Re1+
+{ [%clk 0:04:39.3] [%eval 1.16] } 8... Be7 { [%clk 0:04:26.2] [%eval 1.13] } 9.
+Bxf7+ { [%clk 0:04:31] [%eval -4.54] } 9... Kxf7
+{ [%clk
+0:04:24.7] [%eval -4.51] } 10. c3 { [%clk 0:04:27.9] [%eval -4.87] }
+10... Bg4 { [%clk 0:04:22.8] [%eval -2.06] } 11. Ng5+
+{ [%clk 0:04:15.4] [%eval -4.09] } 11... Bxg5
+{ [%clk 0:04:19.5] [%eval -3.85] } 12. Qxg4 { [%clk 0:04:13.8] [%eval -4.20] }
+12... Rf8 { [%clk 0:04:13.1] [%eval #1] } 13. Qf5+
+{ [%clk 0:04:11.5] [%eval -6.01] } 13... Kg8 { [%clk
+0:04:11.3] [%eval -5.84] }
+14. Qg4 { [%clk 0:04:08] [%eval -6.05] } 14... Bh6
+{ [%clk 0:03:55.5] [%eval -5.04] } 15. Na3 { [%clk
+0:04:00.8] [%eval -5.92] }
+15... Qxd3 { [%clk 0:03:53.8] [%eval -6.29] } 16. Qe6+
+{ [%clk 0:03:58.4] [%eval -6.31] } 16... Kh8 { [%clk 0:03:45.8] [%eval -6.29] }
+17. Nc4 { [%clk 0:03:51.3] [%eval -6.58] } 17... f3
+{ [%clk 0:03:42.7] [%eval -6.02] } 18. g3 { [%clk 0:03:46.4] [%eval -6.65] }
+18... Rf6 { [%clk 0:02:57.2] [%eval -6.50] } 19. Qe8+
+{ [%clk 0:03:06.8] [%eval -6.54] } 19... Rf8 { [%clk 0:02:54.3] [%eval -6.39] }
+20. Qe6 { [%clk 0:02:56] [%eval -6.51] } 20... b5
+{ [%clk
+0:02:40.8] [%eval -6.24] } 21. Ne5 { [%clk 0:02:54.2] [%eval -6.79] }
+21... Nxe5 { [%clk 0:02:39.4] [%eval -6.78] } 22. Rxe5
+{ [%clk 0:02:52] [%eval -6.89] } 22... Rab8 { [%clk 0:02:29.7] [%eval -6.63] }
+23. Rae1 { [%clk 0:02:50.2] [%eval -6.88] } 23... Qd2
+{ [%clk 0:02:16.9] [%eval -6.56] } 24. Qe8 { [%clk 0:02:42.2] [%eval -10.14] }
+24... Rbxe8 { [%clk 0:02:09.8] [%eval -10.10] } 25. Rxe8
+{ [%clk 0:02:40.4] [%eval -10.11] } 25... Kg8
+{ [%clk 0:02:08.3] [%eval -10.30] } 26. Rxf8+ { [%clk
+0:02:31.2] [%eval #-7] }
+26... Kxf8 { [%clk 0:02:05.2] [%eval #-6] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.28"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "X_genius"]
+[Result "0-1"]
+[WhiteElo "1232"]
+[BlackElo "1331"]
+[TimeControl "300"]
+[EndTime "12:23:10 GMT+0000"]
+[Termination "X_genius mat ederek kazandı"]
+[Annotator "stockfish"]
+
+1. d4 { [%clk 0:05:00] [%eval 0.17] } 1... Nf6
+{ [%clk 0:04:58.8] [%eval 0.16] } 2. Bf4 { [%clk 0:04:57.7] [%eval 0.00] } 2...
+e6 { [%clk 0:04:57.9] [%eval 0.10] } 3. Nc3 { [%clk 0:04:56.2] [%eval 0.00] }
+3... c5 { [%clk 0:04:57.1] [%eval 0.42] } 4. e3
+{ [%clk 0:04:48.8] [%eval -0.11] } 4... cxd4 { [%clk 0:04:55.9] [%eval 0.02] }
+5. exd4 { [%clk 0:04:47.1] [%eval 0.09] } 5... d5
+{ [%clk 0:04:55] [%eval 0.99] } 6. Nf3 { [%clk 0:04:43.2] [%eval 0.18] } 6...
+Nc6 { [%clk 0:04:53.8] [%eval 1.93] } 7. Bb5 { [%clk 0:04:41.3] [%eval 0.03] }
+7... a6 { [%clk 0:04:51.4] [%eval 0.17] } 8. Ba4
+{ [%clk 0:04:40.1] [%eval -0.24] } 8... b5 { [%clk 0:04:46.9] [%eval -0.31] }
+9. Bb3 { [%clk 0:04:39.1] [%eval -0.27] } 9... Bd7
+{ [%clk 0:04:46.2] [%eval -0.05] } 10. a4 { [%clk 0:04:37.5] [%eval -0.37] }
+10... Bb4 { [%clk 0:04:42.7] [%eval -0.21] } 11. O-O
+{ [%clk
+0:04:29.3] [%eval -0.40] } 11... Bxc3
+{ [%clk 0:04:38.9] [%eval -0.32] } 12. bxc3 { [%clk 0:04:29.2] [%eval -0.29] }
+12... Ne4 { [%clk 0:04:37.6] [%eval -0.21] } 13. Qd3
+{ [%clk 0:04:24] [%eval -0.22] } 13... b4 { [%clk 0:04:33] [%eval 0.96] } 14.
+cxb4 { [%clk 0:04:19.8] [%eval 0.81] } 14... Nxb4
+{ [%clk 0:04:31.8] [%eval 0.75] } 15. Qe2 { [%clk 0:04:08.9] [%eval 0.65] }
+15... O-O { [%clk 0:04:26.7] [%eval 0.66] } 16. Ne5
+{ [%clk 0:04:05] [%eval 0.52] } 16... f6 { [%clk
+0:04:21.1] [%eval 0.48] } 17.
+Ng4 { [%clk 0:03:50.2] [%eval -0.20] } 17... Nc6
+{ [%clk 0:04:17.8] [%eval -0.17] } 18. Rfd1 { [%clk 0:03:36.9] [%eval -3.13] }
+18... Qb6 { [%clk 0:04:06.8] [%eval -0.13] } 19. Be3
+{ [%clk 0:02:49.9] [%eval -4.39] } 19... Nc3 { [%clk 0:04:01.4] [%eval -4.33] }
+20. a5 { [%clk 0:02:44.9] [%eval -9.28] } 20... Nxe2+
+{ [%clk 0:03:52.2] [%eval -9.36] } 21. Kf1 { [%clk 0:02:39.6] [%eval -9.50] }
+21... Qb5 { [%clk 0:03:49.8] [%eval -8.87] } 22. Rd3
+{ [%clk
+0:02:30.7] [%eval -9.93] } 22... Nexd4
+{ [%clk 0:03:41.8] [%eval -9.45] } 23. Kg1 { [%clk 0:02:15.1] [%eval -9.61] }
+23... Nxb3 { [%clk 0:03:39.7] [%eval -9.89] } 24. Rxb3
+{ [%clk 0:02:12.8] [%eval -9.89] } 24... Qc4 { [%clk 0:03:33.3] [%eval -9.96] }
+25. f3 { [%clk 0:02:00.8] [%eval -10.49] } 25... Nd4
+{ [%clk 0:03:26.6] [%eval -10.16] } 26. Rd3 { [%clk 0:01:47.4] [%eval -10.79] }
+26... f5 { [%clk 0:03:22.1] [%eval -9.19] } 27. Nf2
+{ [%clk 0:01:44.9] [%eval -10.36] } 27... Nxc2
+{ [%clk
+0:03:00.5] [%eval -10.48] } 28. Rc1 { [%clk 0:01:37.4] [%eval -10.75] }
+28... Ba4 { [%clk 0:02:56.4] [%eval -10.15] } 29. Bd2
+{ [%clk 0:01:09.4] [%eval -10.97] } 29... Qa2 { [%clk 0:02:33] [%eval -10.50] }
+30. Rc3 { [%clk 0:01:03.2] [%eval -12.50] } 30... Rfc8
+{ [%clk 0:02:30.9] [%eval -11.13] } 31. Nd1 { [%clk 0:00:55.7] [%eval -11.80] }
+31... Rxc3 { [%clk 0:02:25.2] [%eval -11.36] } 32. Nxc3
+{ [%clk 0:00:55.6] [%eval -11.41] } 32... Qb2
+{ [%clk 0:02:22.2] [%eval -10.29] } 33. Nxa4
+{ [%clk
+0:00:52.1] [%eval -13.70] } 33... Qd4+
+{ [%clk 0:02:19.3] [%eval -13.65] } 34. Kf1 { [%clk 0:00:38.5] [%eval -24.93] }
+34... Qxd2 { [%clk 0:02:16.9] [%eval #-9] } 35. Rb1
+{ [%clk 0:00:30.5] [%eval #-2] } 35... Ne3+ { [%clk 0:02:14.7] [%eval #-1] }
+36. Kg1 { [%clk 0:00:27.9] [%eval #-1] } 36... Qxg2# { [%clk 0:02:13.2] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.02.28"]
+[Round "-"]
+[White "outdoorballpark"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1140"]
+[BlackElo "1181"]
+[TimeControl "300"]
+[EndTime "12:25:35 GMT+0000"]
+[Termination "outdoorballpark rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. d4 { [%clk 0:05:00] [%eval 0.06] } 1... d5 { [%clk 0:05:00] [%eval 0.11] }
+2. Nf3 { [%clk 0:04:58.2] [%eval 0.16] } 2... Bf5
+{ [%clk 0:04:57.8] [%eval 0.29] } 3. Bf4 { [%clk 0:04:56.5] [%eval 0.08] } 3...
+Nc6 { [%clk 0:04:57] [%eval 0.27] } 4. c3 { [%clk 0:04:55.3] [%eval 0.00] }
+4... Nf6 { [%clk 0:04:53.2] [%eval 0.10] } 5. Nbd2
+{ [%clk 0:04:53.6] [%eval 0.06] } 5... Ne4 { [%clk 0:04:51.1] [%eval 0.41] } 6.
+Nxe4 { [%clk 0:04:41] [%eval 0.41] } 6... Bxe4 { [%clk 0:04:51] [%eval 0.51] }
+7. Nd2 { [%clk 0:04:35.3] [%eval 0.47] } 7... f5
+{ [%clk 0:04:45.7] [%eval 5.54] } 8. e3 { [%clk 0:04:17.3] [%eval 5.40] } 8...
+Qd6 { [%clk 0:03:42.7] [%eval 9.25] } 9. Bxd6 { [%clk 0:04:15.4] [%eval 9.15] }
+1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.01"]
+[Round "-"]
+[White "Bobbi1812"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1068"]
+[BlackElo "1132"]
+[TimeControl "300"]
+[EndTime "7:11:57 GMT+0000"]
+[Termination "Bobbi1812 rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.25] } 1... e5 { [%clk 0:05:00] [%eval 0.21] }
+2. Nf3 { [%clk 0:04:58.7] [%eval 0.20] } 2... Nf6
+{ [%clk 0:04:58.7] [%eval 0.38] } 3. d3 { [%clk 0:04:55.5] [%eval -0.23] } 3...
+Nc6 { [%clk 0:04:55.1] [%eval -0.20] } 4. Bg5
+{ [%clk 0:04:53.6] [%eval -0.51] } 4... h6 { [%clk 0:04:50] [%eval -0.37] } 5.
+Bxf6 { [%clk 0:04:52.3] [%eval -0.48] } 5... Qxf6
+{ [%clk 0:04:49.3] [%eval -0.42] } 6. d4 { [%clk 0:04:49.9] [%eval -1.82] }
+6... exd4 { [%clk 0:04:46.8] [%eval -1.84] } 7. Bb5
+{ [%clk 0:04:41.1] [%eval -2.15] } 7... Bc5 { [%clk 0:04:43.5] [%eval -2.17] }
+8. Bxc6 { [%clk 0:04:34.5] [%eval -3.27] } 8... dxc6
+{ [%clk 0:04:42.6] [%eval -3.18] } 9. e5 { [%clk 0:04:32.5] [%eval -4.47] }
+9... Qf4 { [%clk
+0:04:27.8] [%eval -3.66] } 10. O-O
+{ [%clk 0:04:28] [%eval -3.48] } 10... O-O { [%clk 0:04:25.2] [%eval -2.55] }
+11. c3 { [%clk
+0:04:23.1] [%eval -4.04] } 11... dxc3
+{ [%clk 0:04:17.7] [%eval -3.66] } 12. Nxc3 { [%clk 0:04:21.8] [%eval -3.98] }
+12... Be6 { [%clk 0:04:06.6] [%eval -3.51] } 13. a3
+{ [%clk 0:04:15.1] [%eval -4.10] } 13... Rad8
+{ [%clk 0:04:03.8] [%eval -4.12] } 14. Qc2 { [%clk 0:04:11.4] [%eval -4.17] }
+14... f6 { [%clk 0:03:40.6] [%eval -0.94] } 15. exf6
+{ [%clk 0:03:56.7] [%eval -1.13] } 15... Rxf6 { [%clk 0:03:40.5] [%eval 0.07] }
+16. Rad1 { [%clk 0:03:54.4] [%eval -3.18] } 16... Bd6
+{ [%clk
+0:03:38.6] [%eval -2.13] } 17. Ne4 { [%clk 0:03:43.7] [%eval -2.50] }
+17... Bf5 { [%clk 0:03:23] [%eval 3.44] } 18. Nxf6+
+{ [%clk 0:03:36.9] [%eval 3.82] } 18... gxf6 { [%clk 0:03:21.8] [%eval 3.85] }
+19. Qb3+ { [%clk 0:03:30.4] [%eval 3.81] } 19... Kg7
+{ [%clk 0:03:18.4] [%eval 3.84] } 20. Qxb7 { [%clk 0:03:19.5] [%eval 2.21] }
+20... Be4 { [%clk
+0:03:16.2] [%eval 2.64] } 21. Qb3
+{ [%clk 0:03:07] [%eval -0.04] } 21... Bxf3 { [%clk 0:03:13] [%eval 0.00] } 22.
+Rxd6 { [%clk
+0:02:46.8] [%eval 0.00] } 22... Rxd6
+{ [%clk 0:03:00.2] [%eval 0.00] } 23. Qxf3 { [%clk 0:02:41.8] [%eval -0.04] }
+23... Qg5 { [%clk 0:02:57.3] [%eval 1.62] } 24. h3
+{ [%clk 0:02:35.9] [%eval 1.72] } 24... c5 { [%clk 0:02:50.2] [%eval 2.62] }
+25. Qb7 { [%clk 0:02:27.5] [%eval 2.77] } 25... Qd2
+{ [%clk 0:02:39.2] [%eval 4.72] } 26. Qxc7+ { [%clk 0:02:23.6] [%eval 5.21] }
+26... Rd7 { [%clk 0:02:37.6] [%eval 5.33] } 27. Qxc5
+{ [%clk 0:02:19.8] [%eval 5.38] } 27... Qxb2 { [%clk
+0:02:35.3] [%eval 5.32] }
+28. Re1 { [%clk 0:02:15.1] [%eval 5.45] } 28... Kg6
+{ [%clk 0:02:25.7] [%eval 6.31] } 29. h4 { [%clk 0:02:10.9] [%eval 5.96] }
+29... h5 { [%clk 0:02:23.4] [%eval 6.48] } 30. a4
+{ [%clk 0:01:57] [%eval 1.19] } 30... Qd2 { [%clk 0:02:20.7] [%eval 5.22] } 31.
+Qc1 { [%clk 0:01:39.8] [%eval 0.25] } 31... Qd4
+{ [%clk 0:02:10.8] [%eval 2.14] } 32. Qc2+ { [%clk 0:01:36.7] [%eval 2.26] }
+32... Kg7 { [%clk 0:02:04.1] [%eval 3.01] } 33. Qf5
+{ [%clk 0:01:24.4] [%eval 3.29] } 33... Qxh4 { [%clk 0:01:59.3] [%eval #13] }
+34. Qxd7+ { [%clk 0:01:21.1] [%eval #12] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.01"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "OddishAdit"]
+[Result "0-1"]
+[WhiteElo "1091"]
+[BlackElo "1051"]
+[TimeControl "300"]
+[EndTime "10:48:20 GMT+0000"]
+[Termination "OddishAdit mat ederek kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.20] } 1... c6 { [%clk 0:04:59.9] [%eval 0.30] }
+2. Nf3 { [%clk 0:04:58.9] [%eval 0.11] } 2... d5
+{ [%clk 0:04:59.4] [%eval 0.19] } 3. exd5 { [%clk 0:04:55.6] [%eval 0.16] }
+3... cxd5 { [%clk 0:04:59.3] [%eval 0.14] } 4. Bb5+
+{ [%clk 0:04:53.9] [%eval 0.01] } 4... Nc6 { [%clk 0:04:57.9] [%eval 0.02] } 5.
+Nc3 { [%clk 0:04:52.3] [%eval -0.23] } 5... Bg4
+{ [%clk 0:04:55] [%eval -0.10] } 6. O-O { [%clk 0:04:50.5] [%eval -0.50] } 6...
+Bxf3 { [%clk 0:04:53.6] [%eval -0.03] } 7. Qxf3
+{ [%clk 0:04:50.4] [%eval 0.01] } 7... e6 { [%clk 0:04:52.1] [%eval 0.04] } 8.
+d4 { [%clk 0:04:48.9] [%eval -0.01] } 8... a6 { [%clk 0:04:50.8] [%eval 0.20] }
+9. Ba4 { [%clk 0:04:47.6] [%eval -1.08] } 9... b5
+{ [%clk 0:04:45.6] [%eval -1.02] } 10. Nxb5 { [%clk 0:04:45.3] [%eval -1.04] }
+10... axb5 { [%clk 0:04:39.8] [%eval -1.06] } 11. Bxb5
+{ [%clk
+0:04:45.2] [%eval -1.11] } 11... Qb6 { [%clk 0:04:36.3] [%eval 0.43] }
+12. a4 { [%clk 0:04:43.6] [%eval -0.46] } 12... Bd6
+{ [%clk 0:04:27.8] [%eval 3.51] } 13. c3 { [%clk 0:04:31.3] [%eval -1.59] }
+13... Ne7 { [%clk 0:04:26.1] [%eval -1.69] } 14. Qg4
+{ [%clk 0:04:25] [%eval -2.38] } 14... O-O { [%clk 0:04:19.3] [%eval -2.60] }
+15. Bh6 { [%clk 0:04:23.5] [%eval -3.76] } 15... Nf5
+{ [%clk 0:04:13.1] [%eval -3.72] } 16. Be3 { [%clk 0:03:59.9] [%eval -5.13] }
+16... Nxe3 { [%clk
+0:04:08.9] [%eval -5.05] } 17. fxe3
+{ [%clk 0:03:59.8] [%eval -5.10] } 17... g6 { [%clk 0:04:05.6] [%eval -4.22] }
+18. Rf3 { [%clk 0:03:57.8] [%eval -5.80] } 18... h5
+{ [%clk 0:04:01.7] [%eval -4.65] } 19. Qg5 { [%clk 0:03:54.3] [%eval -5.28] }
+19... Be7 { [%clk 0:03:52.5] [%eval -2.04] } 20. Qh6
+{ [%clk 0:03:51] [%eval -2.41] } 20... Na5 { [%clk 0:03:36.3] [%eval 2.14] }
+21. Rh3 { [%clk 0:03:42.5] [%eval -2.55] } 21... Qd8
+{ [%clk 0:03:31.2] [%eval 0.00] } 22. g4 { [%clk 0:03:40.4] [%eval -7.86] }
+22... Bg5 { [%clk 0:03:29.9] [%eval -8.49] } 23. gxh5
+{ [%clk 0:02:55.7] [%eval -9.14] } 23... Bxh6
+{ [%clk
+0:03:26.1] [%eval -9.50] } 24. hxg6 { [%clk 0:02:54.9] [%eval -10.11] }
+24... Qg5+ { [%clk 0:03:20.3] [%eval -10.29] } 25. Rg3
+{ [%clk 0:02:51.6] [%eval -10.81] } 25... Qe7
+{ [%clk 0:02:57.4] [%eval -9.54] } 26. gxf7+ { [%clk 0:02:40.1] [%eval -9.78] }
+26... Kxf7 { [%clk 0:02:56] [%eval -7.58] } 27. Rf1+
+{ [%clk 0:02:38.4] [%eval -7.82] } 27... Qf6 { [%clk
+0:02:41.4] [%eval -7.96] }
+28. Re1 { [%clk 0:02:00.5] [%eval -12.04] } 28... Ke7
+{ [%clk 0:02:32] [%eval -14.75] } 29. Re2 { [%clk
+0:01:57.8] [%eval #-1] }
+29... Qf1# { [%clk 0:02:25.6] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "mrseheiah"]
+[Result "0-1"]
+[WhiteElo "1061"]
+[BlackElo "1106"]
+[TimeControl "300"]
+[EndTime "7:01:16 GMT+0000"]
+[Termination "mrseheiah mat ederek kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:59.9] [%eval 0.08] } 1... c6 { [%clk 0:04:59] [%eval 0.30] }
+2. Nf3 { [%clk 0:04:59.1] [%eval 0.18] } 2... d5
+{ [%clk 0:04:57.9] [%eval 0.14] } 3. exd5 { [%clk 0:04:58.1] [%eval 0.10] }
+3... cxd5 { [%clk 0:04:57] [%eval 0.10] } 4. Bb5+
+{ [%clk 0:04:56.4] [%eval -0.06] } 4... Nc6 { [%clk 0:04:54] [%eval -0.02] } 5.
+d4 { [%clk 0:04:53.3] [%eval -0.13] } 5... Bg4
+{ [%clk 0:04:52.5] [%eval 0.07] } 6. O-O { [%clk 0:04:51.1] [%eval -0.36] }
+6... Qb6 { [%clk 0:04:49.9] [%eval 0.85] } 7. a4
+{ [%clk 0:04:49.3] [%eval -0.17] } 7... a6 { [%clk 0:04:48.2] [%eval -0.21] }
+8. Bxc6+ { [%clk 0:04:24.9] [%eval -0.09] } 8... bxc6
+{ [%clk 0:04:45.8] [%eval 0.26] } 9. Be3 { [%clk 0:04:18.9] [%eval -0.11] }
+9... e6 { [%clk
+0:04:42.8] [%eval 0.00] } 10. b3
+{ [%clk 0:04:13.7] [%eval -0.74] } 10... Bd6 { [%clk 0:04:39.2] [%eval -0.59] }
+11. Nc3 { [%clk 0:04:08.3] [%eval -1.05] } 11... Nf6
+{ [%clk 0:04:35.6] [%eval -0.87] } 12. a5 { [%clk 0:04:06.9] [%eval -0.99] }
+12... Qb4 { [%clk 0:04:30.3] [%eval -0.59] } 13. Nb1
+{ [%clk 0:03:48.5] [%eval -1.18] } 13... O-O { [%clk 0:04:26.6] [%eval -1.06] }
+14. Ra4 { [%clk 0:03:47.3] [%eval -1.58] } 14... Qb8
+{ [%clk 0:04:20.4] [%eval -1.55] } 15. Nbd2 { [%clk
+0:03:42.3] [%eval -3.77] }
+15... Ne4 { [%clk 0:04:16.6] [%eval -1.27] } 16. Nxe4
+{ [%clk 0:03:40.9] [%eval -5.58] } 16... dxe4
+{ [%clk 0:04:13.6] [%eval -0.65] } 17. h3 { [%clk 0:03:36.6] [%eval -0.64] }
+17... exf3 { [%clk 0:04:08.2] [%eval -0.60] } 18. hxg4
+{ [%clk 0:03:34.7] [%eval -0.44] } 18... fxg2
+{ [%clk 0:04:05.7] [%eval -0.44] } 19. Kxg2 { [%clk
+0:03:33.1] [%eval -0.36] }
+19... Ra7 { [%clk 0:03:58.3] [%eval 0.57] } 20. f4
+{ [%clk 0:03:28.2] [%eval -0.30] } 20... Rb7 { [%clk 0:03:55.2] [%eval -0.17] }
+21. Bd2 { [%clk 0:03:20.8] [%eval -0.56] } 21... h6
+{ [%clk 0:03:44.8] [%eval -0.24] } 22. Qe2 { [%clk 0:03:13.5] [%eval -0.49] }
+22... Rb5 { [%clk 0:03:08] [%eval -0.46] } 23. Rc4
+{ [%clk 0:02:49.2] [%eval -0.44] } 23... Qc7 { [%clk 0:03:01.5] [%eval -0.38] }
+24. b4 { [%clk 0:02:24.9] [%eval -1.18] } 24... Rfb8
+{ [%clk
+0:02:54.2] [%eval -1.38] } 25. g5 { [%clk 0:02:12.6] [%eval -1.75] }
+25... hxg5 { [%clk 0:02:49.7] [%eval -0.48] } 26. fxg5
+{ [%clk 0:02:11.2] [%eval -0.33] } 26... Bxb4
+{ [%clk 0:02:27.3] [%eval -0.11] } 27. Bxb4 { [%clk 0:02:06.6] [%eval -0.26] }
+27... Rxb4 { [%clk 0:02:25.6] [%eval -0.03] } 28. Rc5
+{ [%clk 0:01:59.3] [%eval -3.21] } 28... Rxd4
+{ [%clk
+0:02:19.4] [%eval -3.56] } 29. Qf3 { [%clk 0:01:57] [%eval -8.55] }
+29... Rd2+ { [%clk 0:02:12.7] [%eval -6.06] } 30. Kg1
+{ [%clk 0:01:51.9] [%eval #-1] } 30... Qh2# { [%clk 0:02:10.4] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "ganeshmathi07"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1173"]
+[BlackElo "1041"]
+[TimeControl "300"]
+[EndTime "7:09:18 GMT+0000"]
+[Termination "ganeshmathi07 rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:59.9] [%eval 0.11] } 1... e5
+{ [%clk 0:04:58.9] [%eval 0.15] } 2. Nf3 { [%clk 0:04:59.8] [%eval 0.19] } 2...
+Nf6 { [%clk 0:04:56] [%eval 0.32] } 3. Bc4 { [%clk 0:04:59.2] [%eval -0.60] }
+3... Nc6 { [%clk 0:04:52.5] [%eval -0.04] } 4. Ng5
+{ [%clk 0:04:54.7] [%eval -0.04] } 4... d5 { [%clk 0:04:47.7] [%eval -0.04] }
+5. exd5 { [%clk 0:04:53.1] [%eval 0.00] } 5... Nxd5
+{ [%clk 0:04:46.7] [%eval 0.92] } 6. d3 { [%clk 0:04:51.7] [%eval -0.31] } 6...
+h6 { [%clk 0:04:44.3] [%eval 1.02] } 7. Nxf7 { [%clk 0:04:44.7] [%eval 0.95] }
+7... Kxf7 { [%clk 0:04:42.2] [%eval 0.73] } 8. Qf3+
+{ [%clk
+0:04:43.6] [%eval 0.60] } 8... Kg8 { [%clk 0:04:38.6] [%eval 6.36] } 9.
+Bxd5+ { [%clk 0:04:41.2] [%eval 6.76] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "mbaa"]
+[Result "1-0"]
+[WhiteElo "1064"]
+[BlackElo "995"]
+[TimeControl "300"]
+[EndTime "7:16:55 GMT+0000"]
+[Termination "DreadfulCurve01 zamandan kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.22] } 1... d5 { [%clk 0:04:59.9] [%eval 0.67] }
+2. exd5 { [%clk 0:04:56.9] [%eval 0.66] } 2... Qxd5
+{ [%clk 0:04:59.4] [%eval 0.64] } 3. Nc3 { [%clk 0:04:55.9] [%eval 0.63] } 3...
+Qd8 { [%clk
+0:04:58.9] [%eval 0.74] } 4. Bc4 { [%clk 0:04:53.9] [%eval 0.20] }
+4... Bf5 { [%clk 0:04:58.3] [%eval 0.99] } 5. Nf3
+{ [%clk
+0:04:50.3] [%eval 0.32] } 5... e6 { [%clk 0:04:57.3] [%eval 0.31] } 6.
+O-O { [%clk 0:04:48.9] [%eval 0.27] } 6... Bc5
+{ [%clk
+0:04:55.4] [%eval 1.78] } 7. d4 { [%clk 0:04:38.8] [%eval 2.19] } 7...
+Bb6 { [%clk 0:04:53.3] [%eval 2.34] } 8. Bf4 { [%clk
+0:04:33.9] [%eval 0.77] }
+8... Ne7 { [%clk 0:04:51.1] [%eval 0.90] } 9. Re1
+{ [%clk 0:04:32.1] [%eval 0.79] } 9... O-O { [%clk 0:04:48.5] [%eval 0.71] }
+10. Ne4 { [%clk 0:04:31.2] [%eval 0.50] } 10... Bg4
+{ [%clk 0:04:43.8] [%eval 1.12] } 11. c3 { [%clk 0:04:29.1] [%eval 1.30] }
+11... Ng6 { [%clk 0:04:40.3] [%eval 2.00] } 12. h3
+{ [%clk 0:04:19.3] [%eval 0.34] } 12... Bxf3 { [%clk 0:04:28.7] [%eval 0.44] }
+13. Qxf3 { [%clk 0:04:17.7] [%eval 0.39] } 13... Nd7
+{ [%clk
+0:04:26.3] [%eval 2.43] } 14. Bg5 { [%clk 0:04:15] [%eval 2.66] } 14...
+Qe8 { [%clk 0:04:20.2] [%eval 2.65] } 15. Bb5 { [%clk
+0:03:49] [%eval 1.04] }
+15... f6 { [%clk 0:00:17.1] [%eval 2.43] } 16. c4
+{ [%clk 0:03:05.9] [%eval -5.34] } 16... fxg5
+{ [%clk 0:00:15.4] [%eval -5.41] } 17. c5 { [%clk 0:03:03.7] [%eval -8.27] }
+17... Ba5 { [%clk 0:00:14.9] [%eval -5.97] } 18. Qe3
+{ [%clk 0:03:01.9] [%eval -6.32] } 18... Bxe1
+{ [%clk 0:00:11.7] [%eval -6.40] } 19. Rxe1 { [%clk 0:02:59.7] [%eval -6.47] }
+19... Nf6 { [%clk 0:00:10.8] [%eval 5.40] } 20. Nxf6+
+{ [%clk 0:02:58.6] [%eval 5.60] } 20... Rxf6 { [%clk
+0:00:07.2] [%eval 5.69] }
+21. Bxe8 { [%clk 0:02:57.4] [%eval 5.90] } 21... Rxe8
+{ [%clk 0:00:06.7] [%eval 6.02] } 22. Qb3 { [%clk 0:02:55.5] [%eval 5.95] }
+22... Ref8 { [%clk 0:00:06] [%eval 6.35] } 23. f3
+{ [%clk 0:02:52.5] [%eval 5.21] } 23... Nf4 { [%clk 0:00:04.8] [%eval 5.23] }
+24. g3 { [%clk 0:02:50] [%eval 2.18] } 24... Nxh3+
+{ [%clk 0:00:03.3] [%eval 4.98] } 25. Kg2 { [%clk 0:02:49.4] [%eval 5.45] }
+25... Nf4+ { [%clk 0:00:02.3] [%eval 7.28] } 26. gxf4
+{ [%clk
+0:02:48] [%eval 7.57] } 26... gxf4 { [%clk 0:00:01.5] [%eval 8.11] }
+27. Rxe6 { [%clk 0:02:45.7] [%eval 8.88] } 27... Rxe6
+{ [%clk 0:00:00.4] [%eval 9.16] } 28. Qxe6+ { [%clk 0:02:45.3] [%eval 9.24] }
+1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "SatanSatan666"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1016"]
+[BlackElo "1036"]
+[TimeControl "300"]
+[EndTime "10:34:45 GMT+0000"]
+[Termination "SatanSatan666 rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:59.9] [%eval 0.22] } 1... e5
+{ [%clk 0:04:59.1] [%eval 0.16] } 2. d3 { [%clk 0:04:58.7] [%eval -0.14] } 2...
+Nf6 { [%clk 0:04:57.7] [%eval -0.03] } 3. f3 { [%clk 0:04:57.7] [%eval -1.33] }
+3... Bc5 { [%clk 0:04:53.2] [%eval -1.39] } 4. c3
+{ [%clk 0:04:50.6] [%eval -1.60] } 4... d5 { [%clk 0:04:51.2] [%eval -1.48] }
+5. Nd2 { [%clk 0:04:48.1] [%eval -1.94] } 5... Nc6
+{ [%clk 0:04:49.7] [%eval -2.02] } 6. Ne2 { [%clk 0:04:44.9] [%eval -2.42] }
+6... d4 { [%clk 0:04:45.8] [%eval -0.84] } 7. b4
+{ [%clk 0:04:41.1] [%eval -0.80] } 7... dxc3 { [%clk 0:04:20] [%eval 0.12] } 8.
+bxc5 { [%clk 0:04:38.8] [%eval 0.16] } 8... cxd2+
+{ [%clk 0:04:19] [%eval 0.12] } 9. Qxd2 { [%clk 0:04:37.7] [%eval 0.13] } 9...
+Nd4 { [%clk
+0:04:14.1] [%eval 1.57] } 10. Nc3
+{ [%clk 0:04:33.1] [%eval -1.34] } 10... O-O { [%clk 0:04:08] [%eval -0.21] }
+11. Kf2 { [%clk
+0:04:24.6] [%eval -1.19] } 11... Qe7
+{ [%clk 0:04:03.1] [%eval -1.22] } 12. Ba3 { [%clk 0:04:19.8] [%eval -1.24] }
+12... b5 { [%clk 0:03:54.1] [%eval -1.18] } 13. Ne2
+{ [%clk 0:04:12] [%eval -1.25] } 13... a5 { [%clk 0:03:11.3] [%eval -0.20] }
+14. Nxd4 { [%clk 0:04:08.2] [%eval -0.42] } 14... exd4
+{ [%clk 0:03:06.6] [%eval -0.44] } 15. Be2 { [%clk 0:04:05.2] [%eval -1.00] }
+15... b4 { [%clk 0:02:53.9] [%eval -0.04] } 16. Bb2
+{ [%clk 0:04:01.6] [%eval -0.04] } 16... Qxc5
+{ [%clk
+0:02:52.9] [%eval -0.05] } 17. Rhc1 { [%clk 0:03:58] [%eval 0.00] }
+17... Qh5 { [%clk 0:02:25.8] [%eval 1.79] } 18. h3
+{ [%clk
+0:03:55.5] [%eval -0.27] } 18... Qh4+
+{ [%clk 0:02:24.4] [%eval -0.23] } 19. Kg1 { [%clk 0:03:50.7] [%eval -0.15] }
+19... Nh5 { [%clk 0:02:20.9] [%eval 0.32] } 20. Rxc7
+{ [%clk 0:03:47.1] [%eval -3.12] } 20... Bxh3
+{ [%clk 0:02:13.5] [%eval -0.79] } 21. gxh3 { [%clk 0:03:43.1] [%eval -7.02] }
+21... Qg3+ { [%clk 0:02:11.8] [%eval -6.82] } 22. Kf1
+{ [%clk 0:03:37.7] [%eval -6.78] } 22... Qxc7
+{ [%clk 0:01:42.4] [%eval -6.79] } 23. Bxd4 { [%clk 0:03:32.3] [%eval -6.63] }
+23... Qg3 { [%clk
+0:01:37.1] [%eval -6.83] } 24. Bf2
+{ [%clk 0:03:26.6] [%eval -7.43] } 24... Qxh3+
+{ [%clk 0:01:35.3] [%eval -7.67] } 25. Ke1 { [%clk 0:03:21.6] [%eval -7.57] }
+25... Qh1+ { [%clk 0:01:29.8] [%eval -7.07] } 26. Bf1
+{ [%clk 0:03:18.8] [%eval -6.82] } 26... Qxf3
+{ [%clk 0:01:28.8] [%eval -6.60] } 27. Qe2 { [%clk 0:03:16.2] [%eval -7.29] }
+27... Qh1 { [%clk
+0:01:21.2] [%eval -6.77] } 28. Kd2
+{ [%clk 0:03:10.6] [%eval -7.29] } 28... Nf4 { [%clk 0:01:17.5] [%eval -6.86] }
+29. Qe3 { [%clk 0:03:05.7] [%eval -6.69] } 29... Qh6
+{ [%clk 0:01:04.3] [%eval -6.84] } 30. Bg3 { [%clk 0:03:02.6] [%eval -6.86] }
+30... Ne6 { [%clk 0:00:58.9] [%eval -4.25] } 31. Qxh6
+{ [%clk 0:03:00.7] [%eval -4.18] } 31... gxh6
+{ [%clk 0:00:58.8] [%eval -4.02] } 32. Bg2 { [%clk 0:02:55.6] [%eval -4.63] }
+32... Ng5 { [%clk 0:00:56.9] [%eval -3.67] } 33. Rh1
+{ [%clk
+0:02:51.2] [%eval -5.01] } 33... Kg7 { [%clk 0:00:54.6] [%eval -3.91] }
+34. Be5+ { [%clk 0:02:46.4] [%eval -4.45] } 34... f6
+{ [%clk 0:00:53.7] [%eval -4.73] } 35. Bd6 { [%clk 0:02:37] [%eval -4.70] }
+35... Rfd8 { [%clk 0:00:52] [%eval -3.77] } 36. Bc7
+{ [%clk 0:02:34.5] [%eval -5.44] } 36... Rd7 { [%clk 0:00:46] [%eval -5.56] }
+37. Bb6 { [%clk 0:02:27.3] [%eval -6.16] } 37... Rc8
+{ [%clk 0:00:30] [%eval -6.23] } 38. Bxa5 { [%clk 0:02:24.6] [%eval -8.10] }
+38... Rb7 { [%clk 0:00:26.7] [%eval -6.35] } 39. e5
+{ [%clk 0:02:19.7] [%eval -7.79] } 39... fxe5 { [%clk 0:00:25.1] [%eval 5.22] }
+40. Bxb7 { [%clk
+0:02:18.3] [%eval 5.48] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "faj3a"]
+[Result "1-0"]
+[WhiteElo "1063"]
+[BlackElo "1096"]
+[TimeControl "300"]
+[EndTime "11:37:48 GMT+0000"]
+[Termination "DreadfulCurve01 zamandan kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:58] [%eval 0.20] } 1... b6 { [%clk 0:04:59.1] [%eval 0.98] }
+2. Nf3 { [%clk 0:04:56.9] [%eval 0.64] } 2... Bb7
+{ [%clk 0:04:59] [%eval 0.51] } 3. Nc3 { [%clk 0:04:53.8] [%eval 0.54] } 3...
+Nf6 { [%clk 0:04:58.4] [%eval 0.71] } 4. d3 { [%clk 0:04:52.3] [%eval 0.04] }
+4... g6 { [%clk 0:04:57.6] [%eval 0.48] } 5. g3
+{ [%clk 0:04:50.6] [%eval 0.00] } 5... Bg7 { [%clk 0:04:56.7] [%eval 0.07] } 6.
+Bg2 { [%clk 0:04:50] [%eval 0.05] } 6... g5 { [%clk 0:04:30] [%eval 4.10] } 7.
+Nxg5 { [%clk 0:04:39.6] [%eval 3.65] } 7... h6 { [%clk 0:04:28] [%eval 3.81] }
+8. Nf3 { [%clk 0:04:38.1] [%eval 3.92] } 8... h5
+{ [%clk 0:04:26] [%eval 4.43] } 9. Nh4 { [%clk 0:04:34.2] [%eval 4.48] } 9...
+e6 { [%clk 0:04:19.4] [%eval 4.58] } 10. O-O { [%clk 0:04:32.5] [%eval 4.65] }
+10... Ng4 { [%clk 0:04:15.7] [%eval 4.89] } 11. Bf4
+{ [%clk 0:04:15.9] [%eval 3.15] } 11... Bf6 { [%clk 0:04:13.2] [%eval 4.39] }
+12. Nf3 { [%clk 0:04:09.8] [%eval 4.46] } 12... h4
+{ [%clk 0:04:08.8] [%eval 5.68] } 13. Nxh4 { [%clk 0:04:03.5] [%eval 2.68] }
+13... Bxh4 { [%clk 0:04:05.2] [%eval 5.82] } 14. gxh4
+{ [%clk
+0:04:02.5] [%eval 2.86] } 14... Rxh4 { [%clk 0:04:04] [%eval 6.15] }
+15. Bg3 { [%clk 0:03:55] [%eval 4.07] } 15... f5
+{ [%clk
+0:03:30.7] [%eval 5.36] } 16. exf5 { [%clk 0:03:40.8] [%eval 6.02] }
+16... exf5 { [%clk 0:03:16.2] [%eval 9.07] } 17. Bxb7
+{ [%clk 0:03:33] [%eval 9.28] } 17... Nc6 { [%clk 0:03:05] [%eval 9.26] } 18.
+Re1+ { [%clk 0:03:27.4] [%eval 9.41] } 18... Nce5
+{ [%clk 0:02:58.5] [%eval 10.26] } 19. Bxe5 { [%clk 0:03:11.5] [%eval 9.83] }
+19... Kf7 { [%clk 0:02:46.6] [%eval 9.84] } 20. Bxa8
+{ [%clk 0:03:07.8] [%eval 9.56] } 20... Qg5 { [%clk 0:02:37.1] [%eval 10.88] }
+21. Bd5+ { [%clk
+0:03:00.5] [%eval 10.91] } 21... Kg6
+{ [%clk 0:02:31.9] [%eval 11.21] } 22. Bg3 { [%clk 0:02:45.7] [%eval 11.11] }
+22... Rxh2 { [%clk 0:02:05.6] [%eval 11.36] } 23. Re8
+{ [%clk 0:01:47.5] [%eval 10.81] } 23... Rxf2
+{ [%clk 0:01:57.2] [%eval 15.83] } 24. Rg8+ { [%clk 0:01:36.5] [%eval 18.79] }
+24... Kh7 { [%clk 0:01:49.2] [%eval 24.85] } 25. Rxg5
+{ [%clk 0:01:35.1] [%eval #7] } 25... Rg2+ { [%clk 0:01:29.8] [%eval #5] } 26.
+Kxg2 { [%clk 0:01:33.3] [%eval #4] } 26... Ne3+ { [%clk
+0:01:28.5] [%eval #4] }
+27. Kf2 { [%clk 0:01:30.5] [%eval #3] } 27... Nxd1+
+{ [%clk 0:01:25.5] [%eval #3] } 28. Rxd1 { [%clk 0:01:30.4] [%eval #2] } 28...
+Kh6 { [%clk 0:01:24.1] [%eval #2] } 29. Rxf5 { [%clk 0:01:28.3] [%eval #5] }
+1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "RoBerT_G_R"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1008"]
+[BlackElo "1038"]
+[TimeControl "300"]
+[EndTime "12:54:59 GMT+0000"]
+[Termination "RoBerT_G_R rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.26] } 1... e5 { [%clk 0:04:59.9] [%eval 0.26] }
+2. Nf3 { [%clk 0:04:59.3] [%eval 0.23] } 2... Nf6
+{ [%clk 0:04:58] [%eval 0.46] } 3. d4 { [%clk 0:04:57.3] [%eval 0.31] } 3...
+exd4 { [%clk 0:04:57] [%eval 0.49] } 4. Nxd4 { [%clk 0:04:52.8] [%eval -0.27] }
+4... c5 { [%clk 0:04:56.2] [%eval 1.16] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "okdeeplue"]
+[Result "1-0"]
+[WhiteElo "1054"]
+[BlackElo "960"]
+[TimeControl "300"]
+[EndTime "12:59:17 GMT+0000"]
+[Termination "DreadfulCurve01 rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:59.1] [%eval 0.26] } 1... e5
+{ [%clk 0:04:58.6] [%eval 0.24] } 2. Nf3 { [%clk 0:04:55.9] [%eval 0.24] } 2...
+d6 { [%clk 0:04:57.6] [%eval 0.50] } 3. Bc4 { [%clk 0:04:54.6] [%eval 0.37] }
+3... Nc6 { [%clk 0:04:56.9] [%eval 0.59] } 4. O-O
+{ [%clk 0:04:52.7] [%eval 0.38] } 4... g6 { [%clk 0:04:54.7] [%eval 0.61] } 5.
+d4 { [%clk 0:04:49.8] [%eval 0.72] } 5... Na5 { [%clk 0:04:54] [%eval 2.17] }
+6. Bxf7+ { [%clk 0:04:41.3] [%eval -0.91] } 6... Kxf7
+{ [%clk
+0:04:50.7] [%eval -1.00] } 7. dxe5 { [%clk 0:04:40.4] [%eval -1.05] }
+7... dxe5 { [%clk 0:04:45] [%eval 9.94] } 8. Qxd8
+{ [%clk
+0:04:38.8] [%eval 9.67] } 8... Nc4 { [%clk 0:04:36.6] [%eval 12.24] }
+9. Qd5+ { [%clk 0:04:29.1] [%eval 9.87] } 9... Kg7
+{ [%clk 0:04:32.3] [%eval 10.43] } 10. Qxc4 { [%clk 0:04:27.9] [%eval 10.48] }
+10... Nf6 { [%clk 0:04:30.9] [%eval #7] } 11. Nxe5
+{ [%clk 0:04:26.5] [%eval #6] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.02"]
+[Round "-"]
+[White "KingaKingon"]
+[Black "DreadfulCurve01"]
+[Result "0-1"]
+[WhiteElo "1047"]
+[BlackElo "1073"]
+[TimeControl "300"]
+[EndTime "13:08:29 GMT+0000"]
+[Termination "DreadfulCurve01 zamandan kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:59.6] [%eval 0.23] } 1... e5
+{ [%clk 0:04:58.7] [%eval 0.28] } 2. Nf3 { [%clk 0:04:54.7] [%eval 0.25] } 2...
+Nf6 { [%clk 0:04:57.6] [%eval 0.42] } 3. Nxe5 { [%clk 0:04:52.4] [%eval 0.50] }
+3... Qe7 { [%clk
+0:04:56.7] [%eval 0.94] } 4. d4
+{ [%clk 0:04:44.5] [%eval 0.85] } 4... Nxe4 { [%clk 0:04:53.1] [%eval 1.60] }
+5. Qe2 { [%clk
+0:04:37.4] [%eval 0.09] } 5... d5
+{ [%clk 0:04:51.4] [%eval 0.08] } 6. Be3 { [%clk 0:03:57.3] [%eval 0.07] } 6...
+Nd7 { [%clk
+0:04:47.2] [%eval 0.11] } 7. Nd2 { [%clk 0:03:42] [%eval -0.85] }
+7... Nxe5 { [%clk 0:04:44.1] [%eval -0.77] } 8. dxe5
+{ [%clk
+0:03:40.3] [%eval -0.83] } 8... Qxe5 { [%clk 0:04:42.9] [%eval -0.76] }
+9. Nxe4 { [%clk 0:03:36.7] [%eval -0.85] } 9... Qxe4
+{ [%clk 0:04:33.3] [%eval -0.80] } 10. O-O-O { [%clk 0:03:33.1] [%eval -0.69] }
+10... g6 { [%clk 0:04:14.9] [%eval 0.22] } 11. Bd4
+{ [%clk 0:03:24.9] [%eval -1.44] } 11... Qxe2
+{ [%clk 0:04:13.3] [%eval -1.42] } 12. Bxe2 { [%clk 0:03:22.5] [%eval -1.46] }
+12... Rg8 { [%clk 0:04:09.1] [%eval -1.10] } 13. Rhe1
+{ [%clk 0:03:19.9] [%eval -1.09] } 13... Bh6+
+{ [%clk
+0:04:07.9] [%eval -0.20] } 14. Kb1 { [%clk 0:03:11.6] [%eval -0.26] }
+14... Be6 { [%clk 0:04:06.6] [%eval -0.23] } 15. Bg4
+{ [%clk 0:03:08.2] [%eval -0.70] } 15... O-O-O
+{ [%clk 0:03:58.8] [%eval 0.32] } 16. Bxe6+ { [%clk 0:03:06.6] [%eval -0.11] }
+16... fxe6 { [%clk 0:03:58.1] [%eval -0.11] } 17. Rxe6
+{ [%clk 0:03:05.5] [%eval -0.13] } 17... Bf4 { [%clk
+0:03:45] [%eval 0.12] }
+18. g3 { [%clk 0:02:54.4] [%eval 0.00] } 18... Bg5
+{ [%clk 0:03:37.2] [%eval 1.44] } 19. f4 { [%clk
+0:02:51.1] [%eval 1.45] }
+19... Bh6 { [%clk 0:03:36.1] [%eval 1.82] } 20. Rde1
+{ [%clk 0:02:48.4] [%eval 0.62] } 20... g5 { [%clk 0:03:32.1] [%eval 6.76] }
+21. Rxh6 { [%clk 0:02:39.9] [%eval 6.91] } 21... gxf4
+{ [%clk 0:03:30.7] [%eval 6.85] } 22. gxf4 { [%clk 0:02:35.7] [%eval 6.87] }
+22... Rg4 { [%clk 0:03:29.6] [%eval 7.75] } 23. Be5
+{ [%clk 0:02:28.5] [%eval 6.96] } 23... Re8 { [%clk 0:03:23.4] [%eval 7.97] }
+24. Rxh7 { [%clk 0:02:26.4] [%eval 7.87] } 24... Rxf4
+{ [%clk
+0:03:13] [%eval 8.14] } 25. Rh8 { [%clk 0:01:51.7] [%eval 7.03] } 25...
+Rff8 { [%clk 0:02:33.8] [%eval 7.03] } 26. Rxf8
+{ [%clk 0:01:48.4] [%eval 6.83] } 26... Rxf8 { [%clk 0:02:32.9] [%eval 6.55] }
+27. Rg1 { [%clk 0:01:32.9] [%eval 6.60] } 27... Kd7
+{ [%clk 0:02:30.3] [%eval 6.80] } 28. a3 { [%clk 0:01:26] [%eval 6.42] } 28...
+b5 { [%clk 0:02:27.4] [%eval 6.87] } 29. Rg7+ { [%clk 0:01:23.9] [%eval 7.08] }
+29... Ke6 { [%clk 0:02:24.9] [%eval 7.07] } 30. Bg3
+{ [%clk
+0:01:19.6] [%eval 6.50] } 30... Rf1+ { [%clk 0:02:20.7] [%eval 6.48] }
+31. Ka2 { [%clk 0:01:17.1] [%eval 6.59] } 31... c5
+{ [%clk 0:02:18.7] [%eval 6.59] } 32. Rxa7 { [%clk 0:01:15.1] [%eval 6.13] }
+32... d4 { [%clk 0:02:14.1] [%eval 6.36] } 33. Rc7
+{ [%clk 0:01:10.2] [%eval 6.46] } 33... c4 { [%clk 0:02:12.4] [%eval 6.61] }
+34. Rc6+ { [%clk 0:00:51] [%eval 6.63] } 34... Kd7
+{ [%clk 0:02:10.1] [%eval 7.27] } 35. Rb6 { [%clk 0:00:47.6] [%eval 6.98] }
+35... Rf5 { [%clk
+0:02:04.6] [%eval 7.25] } 36. Rd6+
+{ [%clk 0:00:42.3] [%eval 7.18] } 36... Ke7 { [%clk 0:01:57] [%eval 7.28] } 37.
+Rxd4 { [%clk 0:00:41.8] [%eval 7.29] } 37... Ke6
+{ [%clk 0:01:55.4] [%eval 7.24] } 38. Rd6+ { [%clk 0:00:39.8] [%eval 7.12] }
+38... Ke7 { [%clk 0:01:54.5] [%eval 7.11] } 39. a4
+{ [%clk 0:00:27.4] [%eval 7.07] } 39... bxa4 { [%clk
+0:01:51.5] [%eval 6.89] }
+40. Rc6 { [%clk 0:00:23.6] [%eval 6.84] } 40... Ra5
+{ [%clk 0:01:47.3] [%eval 6.92] } 41. Rxc4 { [%clk 0:00:21.6] [%eval 6.80] }
+41... Ra6 { [%clk 0:01:46.1] [%eval 6.83] } 42. Ka3
+{ [%clk 0:00:18.7] [%eval 6.86] } 42... Re6 { [%clk 0:01:41.4] [%eval 6.82] }
+43. Rxa4 { [%clk 0:00:18.6] [%eval 6.81] } 43... Re2
+{ [%clk 0:01:40.5] [%eval 6.98] } 44. c4 { [%clk 0:00:15.9] [%eval 7.46] }
+44... Kd7 { [%clk 0:01:37.9] [%eval 7.53] } 45. c5
+{ [%clk 0:00:14.6] [%eval 7.27] } 45... Kc6 { [%clk 0:01:36.8] [%eval 7.67] }
+46. Ra5 { [%clk 0:00:12.3] [%eval 7.70] } 46... Kd5
+{ [%clk
+0:01:34.1] [%eval 7.90] } 47. Rb5 { [%clk 0:00:09.6] [%eval 7.95] }
+47... Rc2 { [%clk 0:01:32.7] [%eval 7.95] } 48. c6+
+{ [%clk 0:00:07.3] [%eval 7.11] } 48... Kxc6 { [%clk 0:01:29.3] [%eval 7.11] }
+49. Rb8 { [%clk 0:00:03.4] [%eval 7.03] } 49... Rd2
+{ [%clk 0:01:25.5] [%eval 7.09] } 50. Rc8+ { [%clk 0:00:01.4] [%eval 7.11] }
+50... Kb5 { [%clk
+0:01:24.8] [%eval 7.10] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.03"]
+[Round "-"]
+[White "vijaypyare"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1102"]
+[BlackElo "1056"]
+[TimeControl "300"]
+[EndTime "9:00:06 GMT+0000"]
+[Termination "vijaypyare rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:59.9] [%eval 0.20] } 1... e5 { [%clk 0:04:59] [%eval 0.18] }
+2. d4 { [%clk 0:04:58.8] [%eval -0.01] } 2... exd4
+{ [%clk 0:04:57.7] [%eval -0.08] } 3. Qxd4 { [%clk 0:04:57.9] [%eval -0.17] }
+3... c5 { [%clk 0:04:56.1] [%eval 1.71] } 4. Qd1
+{ [%clk 0:04:57.1] [%eval 0.75] } 4... Nc6 { [%clk 0:04:54.8] [%eval 0.79] } 5.
+Nc3 { [%clk 0:04:55.4] [%eval 0.86] } 5... d6 { [%clk 0:04:53.2] [%eval 0.92] }
+6. Be3 { [%clk 0:04:51.8] [%eval 0.85] } 6... Nf6
+{ [%clk 0:04:51.3] [%eval 0.69] } 7. Qf3 { [%clk 0:04:50.1] [%eval -0.44] }
+7... Bg4 { [%clk 0:04:44.6] [%eval 0.12] } 8. Qg3
+{ [%clk 0:04:46] [%eval 0.16] } 8... g6 { [%clk 0:04:40.8] [%eval 1.09] } 9.
+Bb5 { [%clk 0:04:43.7] [%eval 1.32] } 9... Bg7
+{ [%clk 0:04:36.9] [%eval 1.20] } 10. f3 { [%clk 0:04:38.3] [%eval 0.88] }
+10... Bh5 { [%clk 0:04:33.9] [%eval 4.75] } 11. O-O-O
+{ [%clk
+0:04:37.1] [%eval 5.01] } 11... O-O { [%clk 0:04:32.6] [%eval 5.25] }
+12. Rxd6 { [%clk 0:04:33] [%eval 3.09] } 12... Nd4
+{ [%clk 0:04:25.3] [%eval 7.45] } 13. Rxd8 { [%clk 0:04:30.4] [%eval 7.58] }
+1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.03"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "WileyPete96"]
+[Result "1-0"]
+[WhiteElo "1069"]
+[BlackElo "950"]
+[TimeControl "300"]
+[EndTime "9:05:31 GMT+0000"]
+[Termination "DreadfulCurve01 mat ederek kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.24] } 1... e5 { [%clk 0:04:59.9] [%eval 0.28] }
+2. Nf3 { [%clk 0:04:58.9] [%eval 0.33] } 2... Nc6
+{ [%clk 0:04:59.3] [%eval 0.35] } 3. Bc4 { [%clk 0:04:57.6] [%eval 0.27] } 3...
+h6 { [%clk 0:04:58.1] [%eval 0.72] } 4. O-O { [%clk 0:04:56.6] [%eval 0.58] }
+4... Nf6 { [%clk 0:04:54.3] [%eval 0.47] } 5. Nc3
+{ [%clk 0:04:54.1] [%eval 0.25] } 5... Bc5 { [%clk 0:04:46.7] [%eval 0.29] } 6.
+d3 { [%clk 0:04:34.9] [%eval 0.14] } 6... a6 { [%clk 0:04:42.9] [%eval 0.27] }
+7. Bd5 { [%clk 0:04:20] [%eval 0.04] } 7... Nxd5
+{ [%clk 0:04:35.4] [%eval 0.35] } 8. exd5 { [%clk 0:04:17.7] [%eval 0.27] }
+8... Ne7 { [%clk 0:04:34] [%eval 0.35] } 9. Nxe5
+{ [%clk 0:04:14.5] [%eval 0.34] } 9... O-O { [%clk 0:04:26.9] [%eval 1.05] }
+10. d4 { [%clk 0:03:22.1] [%eval 0.45] } 10... Ba7
+{ [%clk 0:04:22.7] [%eval 1.22] } 11. Bxh6 { [%clk
+0:03:15.1] [%eval -2.10] }
+11... gxh6 { [%clk 0:04:18] [%eval -2.43] } 12. Qg4+
+{ [%clk 0:03:14.4] [%eval -3.92] } 12... Kh7 { [%clk 0:04:11.4] [%eval -3.92] }
+13. Ne4 { [%clk 0:03:04.6] [%eval -4.00] } 13... Nxd5
+{ [%clk 0:03:55.6] [%eval 0.00] } 14. Qf5+ { [%clk 0:02:37.4] [%eval 0.00] }
+14... Kg8 { [%clk 0:03:44.2] [%eval 0.00] } 15. Ng4
+{ [%clk 0:02:28.9] [%eval -1.82] } 15... Ne7 { [%clk 0:03:16.6] [%eval #2] }
+16. Nxh6+ { [%clk 0:02:26.9] [%eval #2] } 16... Kg7
+{ [%clk
+0:02:58] [%eval #2] } 17. Qf6+ { [%clk 0:02:05.7] [%eval #1] } 17...
+Kh7 { [%clk 0:02:51.7] [%eval #1] } 18. Ng5# { [%clk 0:02:05] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.03"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "TedZedgm"]
+[Result "0-1"]
+[WhiteElo "1052"]
+[BlackElo "1068"]
+[TimeControl "300"]
+[EndTime "10:57:51 GMT+0000"]
+[Termination "TedZedgm rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.23] } 1... e6 { [%clk 0:04:58.4] [%eval 0.33] }
+2. Nf3 { [%clk 0:04:58.9] [%eval 0.14] } 2... d5
+{ [%clk 0:04:56.2] [%eval 0.17] } 3. exd5 { [%clk 0:04:57.8] [%eval 0.16] }
+3... exd5 { [%clk 0:04:55.1] [%eval 0.18] } 4. c4
+{ [%clk 0:04:56.9] [%eval -0.54] } 4... Nf6 { [%clk 0:04:47.8] [%eval -0.01] }
+5. Nc3 { [%clk 0:04:49.8] [%eval -1.98] } 5... Bb4
+{ [%clk 0:04:44.9] [%eval 0.36] } 6. Qe2+ { [%clk 0:04:40.3] [%eval -0.26] }
+6... Be6 { [%clk 0:04:37.7] [%eval 0.21] } 7. Ne5
+{ [%clk 0:04:38.5] [%eval -3.60] } 7... Bxc3 { [%clk 0:04:35.5] [%eval -0.43] }
+8. dxc3 { [%clk 0:04:37.2] [%eval -0.34] } 8... O-O
+{ [%clk 0:04:32.2] [%eval -0.32] } 9. cxd5 { [%clk 0:04:35.2] [%eval -0.76] }
+9... Qxd5 { [%clk
+0:04:27.8] [%eval -0.80] } 10. Qe3
+{ [%clk 0:04:18.4] [%eval -4.05] } 10... Re8 { [%clk 0:04:23.1] [%eval -3.78] }
+11. Qg3 { [%clk 0:04:11.3] [%eval -7.32] } 11... Bg4
+{ [%clk 0:04:16.3] [%eval -7.36] } 12. f4 { [%clk 0:04:01.6] [%eval -9.19] }
+12... Nc6 { [%clk 0:04:11.5] [%eval -8.29] } 13. Bc4
+{ [%clk 0:03:54.3] [%eval -15.00] } 13... Qe4+
+{ [%clk 0:04:07.1] [%eval -8.26] } 14. Qe3 { [%clk 0:03:43.6] [%eval -8.39] }
+14... Qxg2 { [%clk 0:03:56.4] [%eval -7.30] } 15. Rg1
+{ [%clk
+0:03:40.1] [%eval -7.46] } 15... Qxh2
+{ [%clk 0:03:43.3] [%eval -7.52] } 16. Bd2 { [%clk 0:03:09.9] [%eval -13.01] }
+16... Rad8 { [%clk 0:03:31] [%eval -8.08] } 17. Rxg4
+{ [%clk 0:02:59.6] [%eval -9.72] } 17... Nxg4
+{ [%clk 0:03:22.1] [%eval -11.29] } 18. Nxg4 { [%clk 0:02:53] [%eval -20.25] }
+18... Rxe3+ { [%clk 0:03:17.4] [%eval -10.59] } 19. Nxe3
+{ [%clk 0:02:52.9] [%eval -19.89] } 19... Qxd2+
+{ [%clk 0:03:08.3] [%eval -21.40] } 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.03"]
+[Round "-"]
+[White "lukadobnikar"]
+[Black "DreadfulCurve01"]
+[Result "1-0"]
+[WhiteElo "1102"]
+[BlackElo "1037"]
+[TimeControl "300"]
+[EndTime "11:02:06 GMT+0000"]
+[Termination "lukadobnikar rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:04:58.3] [%eval 0.13] } 1... e5 { [%clk 0:04:59] [%eval 0.21] }
+2. f4 { [%clk 0:04:57] [%eval -0.49] } 2... exf4
+{ [%clk 0:04:57.7] [%eval -0.50] } 3. Bc4 { [%clk 0:04:55.6] [%eval -0.63] }
+3... Qh4+ { [%clk 0:04:55.6] [%eval -0.61] } 4. Kf1
+{ [%clk 0:04:54.4] [%eval -0.55] } 4... Nf6 { [%clk 0:04:52.4] [%eval -0.54] }
+5. Nf3 { [%clk 0:04:52.2] [%eval -0.72] } 5... Qg4
+{ [%clk 0:04:48.1] [%eval 5.32] } 6. e5 { [%clk 0:04:48.6] [%eval -0.45] } 6...
+Ne4 { [%clk 0:04:43.2] [%eval 1.19] } 7. Qe2 { [%clk 0:04:30.5] [%eval 0.73] }
+7... Ng5 { [%clk 0:04:19.1] [%eval 0.68] } 8. h3
+{ [%clk 0:04:00.2] [%eval 0.74] } 8... Qf5 { [%clk 0:03:54.6] [%eval 6.25] } 9.
+d3 { [%clk 0:03:53.4] [%eval -1.02] } 9... Bc5
+{ [%clk 0:03:48.4] [%eval 7.76] } 10. Nc3 { [%clk 0:03:48.6] [%eval 0.10] }
+10... Nc6 { [%clk 0:03:46.8] [%eval 1.73] } 11. Nd5
+{ [%clk
+0:03:43.3] [%eval -0.27] } 11... Bb6 { [%clk 0:03:39.4] [%eval 2.69] }
+12. Nxf4 { [%clk 0:03:26.3] [%eval -1.41] } 12... O-O
+{ [%clk 0:03:30.5] [%eval 7.03] } 13. g4 { [%clk 0:03:13.9] [%eval 6.94] } 1-0
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.03.03"]
+[Round "-"]
+[White "DreadfulCurve01"]
+[Black "ototohumu"]
+[Result "0-1"]
+[WhiteElo "1021"]
+[BlackElo "1028"]
+[TimeControl "300"]
+[EndTime "11:12:19 GMT+0000"]
+[Termination "ototohumu rakibinin terk etmesi sonucu kazandı"]
+[Annotator "stockfish"]
+
+1. e4 { [%clk 0:05:00] [%eval 0.26] } 1... d5 { [%clk 0:04:59.8] [%eval 0.60] }
+2. exd5 { [%clk 0:04:58.1] [%eval 0.65] } 2... Nf6
+{ [%clk 0:04:58.7] [%eval 0.48] } 3. Nc3 { [%clk 0:04:54.9] [%eval 0.15] } 3...
+Nxd5 { [%clk
+0:04:53.7] [%eval 0.22] } 4. Nxd5
+{ [%clk 0:04:54.8] [%eval -0.01] } 4... Qxd5 { [%clk 0:04:53] [%eval -0.03] }
+5. c4 { [%clk
+0:04:54.4] [%eval -0.91] } 5... Qe5+
+{ [%clk 0:04:45.6] [%eval 0.12] } 6. Ne2 { [%clk 0:04:33.4] [%eval -0.15] }
+6... Qe4 { [%clk 0:04:38.6] [%eval 0.13] } 7. d4
+{ [%clk 0:04:29.5] [%eval -0.02] } 7... e5 { [%clk 0:04:30.3] [%eval 0.09] } 8.
+d5 { [%clk 0:04:20.8] [%eval -0.35] } 8... Qxc4
+{ [%clk 0:04:25.1] [%eval -0.44] } 9. Nc3 { [%clk 0:04:11.7] [%eval -0.38] }
+9... Qg4 { [%clk 0:04:06.5] [%eval -0.42] } 10. Qb3
+{ [%clk 0:03:39.3] [%eval -0.88] } 10... Bb4 { [%clk 0:03:41.5] [%eval 0.02] }
+11. Bd2 { [%clk 0:03:21.9] [%eval -0.64] } 11... O-O
+{ [%clk 0:03:37] [%eval -0.70] } 12. f3 { [%clk 0:03:16.6] [%eval -0.90] }
+12... Qh4+ { [%clk 0:03:24.6] [%eval -0.96] } 13. g3
+{ [%clk 0:03:12.6] [%eval -0.90] } 13... Qf6 { [%clk
+0:03:19.6] [%eval 5.29] }
+14. Bg2 { [%clk 0:03:07.1] [%eval -0.91] } 14... Na6
+{ [%clk 0:03:02.5] [%eval -0.76] } 15. O-O-O { [%clk 0:03:00.7] [%eval -1.67] }
+15... Rd8 { [%clk 0:02:51] [%eval -0.86] } 16. f4
+{ [%clk 0:02:53.5] [%eval -2.57] } 16... exf4
+{ [%clk 0:02:46.7] [%eval -2.77] } 17. Bxf4 { [%clk 0:02:51.5] [%eval -2.90] }
+17... Bf5 { [%clk 0:02:30.3] [%eval -2.60] } 18. Be4
+{ [%clk 0:02:31.2] [%eval -4.91] } 18... Bxc3
+{ [%clk 0:02:13.9] [%eval -4.76] } 19. Bxf5 { [%clk
+0:02:17.4] [%eval -4.64] }
+19... Bxb2+ { [%clk 0:02:07.8] [%eval -4.60] } 20. Qxb2
+{ [%clk 0:02:16.5] [%eval -4.68] } 20... Qxf5 { [%clk 0:02:05] [%eval -4.82] }
+21. Qxb7 { [%clk 0:02:08.1] [%eval -8.70] } 21... Nc5
+{ [%clk 0:02:00.7] [%eval -4.27] } 22. Qxc7 { [%clk 0:01:57.6] [%eval -9.88] }
+22... Nd3+ { [%clk 0:01:44.9] [%eval -8.03] } 23. Kd2
+{ [%clk
+0:01:43.2] [%eval -12.39] } 23... Nf2
+{ [%clk 0:01:15.9] [%eval -9.82] } 24. Ke2 { [%clk 0:01:01.5] [%eval -10.02] }
+24... Nxh1 { [%clk 0:01:06.5] [%eval -9.52] } 25. Rxh1
+{ [%clk 0:01:00.1] [%eval -10.94] } 25... Rxd5
+{ [%clk 0:01:01.4] [%eval -9.09] } 26. Rf1 { [%clk 0:00:58.4] [%eval -10.26] }
+26... Re8+ { [%clk 0:00:58.6] [%eval -8.45] } 27. Kf2
+{ [%clk 0:00:55.5] [%eval -8.59] } 27... Rd2+
+{ [%clk 0:00:52.8] [%eval -8.12] } 28. Kg1 { [%clk 0:00:52.4] [%eval -8.40] }
+28... Rxa2 { [%clk
+0:00:48.9] [%eval -8.13] } 29. Qc6
+{ [%clk 0:00:26.5] [%eval -8.42] } 29... Rc8 { [%clk 0:00:42.5] [%eval -8.37] }
+30. Bc7 { [%clk 0:00:20.6] [%eval -9.57] } 30... Qe6
+{ [%clk 0:00:29.8] [%eval -8.45] } 31. Qb7 { [%clk 0:00:17.2] [%eval -11.73] }
+31... Rf8 { [%clk 0:00:24.6] [%eval -8.59] } 32. Bf4
+{ [%clk 0:00:15.2] [%eval -8.56] } 32... Qc4 { [%clk 0:00:17.2] [%eval -8.26] }
+33. Qb1 { [%clk 0:00:13.9] [%eval #-6] } 33... Qd4+
+{ [%clk 0:00:14.1] [%eval #-5] } 34. Kh1 { [%clk
+0:00:11.7] [%eval #-4] } 34...
+Rb2 { [%clk 0:00:11.4] [%eval -8.61] } 35. Bc1 { [%clk 0:00:08.3] [%eval #-4] }
+35... Rxb1 { [%clk 0:00:09.7] [%eval -19.40] } 0-1
+
